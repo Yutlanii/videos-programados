@@ -53,7 +53,7 @@ def programar(item, red, canal, cuando):
          "dueAt": cuando.strftime("%Y-%m-%dT%H:%M:%S.000Z"),
          "assets": [{"video": {"url": url, "metadata": {"thumbnailOffset": int(CFG.get("miniatura_ms", 1500))}}}]}
     if red == "youtube":
-        i["metadata"] = {"youtube": {"title": item["titulo"][:100], "privacy": "public", "madeForKids": False, "type": "short"}}
+        i["metadata"] = {"youtube": {"title": item["titulo"][:100], "privacy": "public", "categoryId": "27", "madeForKids": False, "type": "short"}}  # 27 = Educación
     elif red == "facebook":
         i["metadata"] = {"facebook": {"type": "reel"}}
     elif red == "tiktok":
