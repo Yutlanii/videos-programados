@@ -64,12 +64,41 @@ def programar(item, red, canal, cuando):
     return r["post"]["id"]
 
 
+DEL = """mutation($i: DeletePostInput!) { deletePost(input: $i) { __typename ... on DeletePostSuccess { id } } }"""
+
+
+def reacomodar(cola, hecho, ahora):
+    """Si un video cambió de fecha, salió de la cola o perdió una red, se borra de Buffer lo ya programado
+    (solo si aún no se publica) para que main() lo vuelva a programar en su fecha nueva."""
+    por_id = {i["id"]: i for i in cola}
+    borrados = 0
+    for clave in list(hecho):
+        vid, red = clave.split("|")
+        v = hecho[clave]
+        if dt.datetime.fromisoformat(v["cuando"]) <= ahora + dt.timedelta(minutes=20):
+            continue  # ya publicado o a punto de publicarse: no se toca
+        it = por_id.get(vid)
+        if it and it["cuando_utc"] == v["cuando"] and red in it["redes"]:
+            continue
+        try:
+            r = gql(DEL, {"i": {"id": v["post"]}})["deletePost"]
+            if r.get("__typename") != "DeletePostSuccess":
+                raise RuntimeError(r)
+            hecho.pop(clave)
+            borrados += 1
+            print(f"  quitado de Buffer {clave} (antes {v['cuando']}); se reprograma si sigue en la cola")
+        except Exception as e:
+            print(f"  ERROR al quitar {clave}: {e}")
+    return borrados
+
+
 def main():
     cola = json.loads((AQUI / "cola.json").read_text(encoding="utf-8"))
     hecho_f = AQUI / "hecho.json"
     hecho = json.loads(hecho_f.read_text(encoding="utf-8")) if hecho_f.exists() else {}
     ahora = dt.datetime.now(dt.timezone.utc)
     limite = ahora + dt.timedelta(days=DIAS)
+    reacomodar(cola, hecho, ahora)
     C = canales()
     print("Canales en Buffer:", {k: v["displayName"] for k, v in C.items()})
     nuevos, errores = 0, 0

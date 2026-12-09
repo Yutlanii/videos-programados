@@ -72,16 +72,16 @@
   "video": "v/AST-02.mp4"
  },
  {
-  "id": "GEO-02",
-  "titulo": "¿MDS o MDT? La diferencia en 90 segundos",
-  "texto": "¿MDS o MDT? 🛰️ Un dron mide millones de puntos, y con ellos salen dos modelos:\n• MDS: la superficie, con techos, árboles y autos.\n• MDT: el terreno desnudo (bajo los edificios se interpola).\n• MDS − MDT = la altura de cada objeto: un árbol de 18 m, un edificio de 21 m.\n¿Qué tema quieres que explique después?\n\n#viral #fyp #fy #tendencia #parati #ciencia #datoscuriosos #aprendeentiktok #geomática #lidar",
+  "id": "AST-03",
+  "titulo": "¿Qué es un agujero negro? (no es un agujero)",
+  "texto": "Un agujero negro no es un agujero: es lo contrario. 🕳️\n• Es muchísima masa en muy poco espacio.\n• Desde el horizonte de eventos, ni la luz puede escapar.\n• Si el Sol fuera un agujero negro de la misma masa, la Tierra seguiría en su órbita… a oscuras.\nEn el centro de nuestra galaxia hay uno de 4 millones de soles. ¿Qué te preguntarías de él?\n\n#viral #fyp #fy #tendencia #parati #ciencia #datoscuriosos #aprendeentiktok #astronomia #espacio",
   "redes": [
    "facebook",
    "tiktok",
    "youtube"
   ],
   "cuando_utc": "2026-12-13T01:00:00+00:00",
-  "video": "v/GEO-02.mp4"
+  "video": "v/AST-03.mp4"
  },
  {
   "id": "ZOO-01",
@@ -96,16 +96,16 @@
   "video": "v/ZOO-01.mp4"
  },
  {
-  "id": "MAT-01",
-  "titulo": "¿Qué es pi y por qué aparece en todas partes?",
-  "texto": "¿Qué es pi? Contorno ÷ diámetro de cualquier círculo. ⭕\n• π = 3.14159… y sus decimales nunca terminan ni se repiten (es irracional).\n• Arquímedes lo acorraló con polígonos de 96 lados.\n• Aparece en ondas, péndulos y en la campana de la estadística.\nLa NASA usa solo 15 decimales. ¿Cuántos te sabes tú?\n\n#viral #fyp #fy #tendencia #parati #ciencia #datoscuriosos #aprendeentiktok #matemáticas #pi",
+  "id": "AST-04",
+  "titulo": "¿Por qué la Luna cambia de forma cada noche?",
+  "texto": "La Luna nunca cambia de forma: siempre tiene una mitad iluminada. 🌙\n• El Sol ilumina siempre la cara que mira hacia él.\n• Al girar alrededor de la Tierra, vemos esa mitad desde ángulos distintos.\n• Luna nueva, cuartos, llena… un ciclo de 29.5 días. Y no, no es la sombra de la Tierra.\n¿Cuál es tu fase favorita?\n\n#viral #fyp #fy #tendencia #parati #ciencia #datoscuriosos #aprendeentiktok #luna #astronomia",
   "redes": [
    "facebook",
    "tiktok",
    "youtube"
   ],
   "cuando_utc": "2026-12-15T01:00:00+00:00",
-  "video": "v/MAT-01.mp4"
+  "video": "v/AST-04.mp4"
  },
  {
   "id": "TEC-01",
@@ -120,30 +120,6 @@
   "video": "v/TEC-01.mp4"
  },
  {
-  "id": "AST-03",
-  "titulo": "¿Qué es un agujero negro? (no es un agujero)",
-  "texto": "Un agujero negro no es un agujero: es lo contrario. 🕳️\n• Es muchísima masa en muy poco espacio.\n• Desde el horizonte de eventos, ni la luz puede escapar.\n• Si el Sol fuera un agujero negro de la misma masa, la Tierra seguiría en su órbita… a oscuras.\nEn el centro de nuestra galaxia hay uno de 4 millones de soles. ¿Qué te preguntarías de él?\n\n#viral #fyp #fy #tendencia #parati #ciencia #datoscuriosos #aprendeentiktok #astronomia #espacio",
-  "redes": [
-   "facebook",
-   "tiktok",
-   "youtube"
-  ],
-  "cuando_utc": "2026-12-17T01:00:00+00:00",
-  "video": "v/AST-03.mp4"
- },
- {
-  "id": "AST-04",
-  "titulo": "¿Por qué la Luna cambia de forma cada noche?",
-  "texto": "La Luna nunca cambia de forma: siempre tiene una mitad iluminada. 🌙\n• El Sol ilumina siempre la cara que mira hacia él.\n• Al girar alrededor de la Tierra, vemos esa mitad desde ángulos distintos.\n• Luna nueva, cuartos, llena… un ciclo de 29.5 días. Y no, no es la sombra de la Tierra.\n¿Cuál es tu fase favorita?\n\n#viral #fyp #fy #tendencia #parati #ciencia #datoscuriosos #aprendeentiktok #luna #astronomia",
-  "redes": [
-   "facebook",
-   "tiktok",
-   "youtube"
-  ],
-  "cuando_utc": "2026-12-18T01:00:00+00:00",
-  "video": "v/AST-04.mp4"
- },
- {
   "id": "FIS-02",
   "titulo": "¿Cómo vuela un avión de 400 toneladas?",
   "texto": "¿Cómo se sostiene en el aire un avión de 400 toneladas? ✈️\n• El ala, curvada e inclinada, desvía muchísimo aire hacia abajo.\n• Por la 3ª ley de Newton, el aire empuja el ala hacia arriba.\n• Arriba del ala el aire va más rápido y hay menos presión.\nSpoiler: el mito de que \"el aire de arriba alcanza al de abajo\" es falso. ¿Lo habías escuchado?\n\n#viral #fyp #fy #tendencia #parati #ciencia #datoscuriosos #aprendeentiktok #fisica #aviones",
@@ -152,7 +128,7 @@
    "tiktok",
    "youtube"
   ],
-  "cuando_utc": "2026-12-19T01:00:00+00:00",
+  "cuando_utc": "2026-12-17T01:00:00+00:00",
   "video": "v/FIS-02.mp4"
  },
  {
@@ -164,8 +140,20 @@
    "tiktok",
    "youtube"
   ],
-  "cuando_utc": "2026-12-20T01:00:00+00:00",
+  "cuando_utc": "2026-12-18T01:00:00+00:00",
   "video": "v/FIS-03.mp4"
+ },
+ {
+  "id": "IA-02",
+  "titulo": "¿Cómo aprende una IA a reconocer un gato?",
+  "texto": "Nadie le escribe a una IA las reglas para reconocer un gato. 🤖🐱\n• Una red neuronal multiplica números por \"pesos\" y los suma.\n• Al principio se equivoca; se mide el error y se ajusta cada peso un poquito.\n• Millones de fotos después, detecta orejas, bigotes y formas sola.\nAprender, para una máquina, es equivocarse cada vez menos. ¿Qué otro tema de IA quieres ver?\n\n#viral #fyp #fy #tendencia #parati #ciencia #datoscuriosos #aprendeentiktok #inteligenciaartificial #IA",
+  "redes": [
+   "facebook",
+   "tiktok",
+   "youtube"
+  ],
+  "cuando_utc": "2026-12-19T01:00:00+00:00",
+  "video": "v/IA-02.mp4"
  },
  {
   "id": "FIS-14",
@@ -176,7 +164,7 @@
    "tiktok",
    "youtube"
   ],
-  "cuando_utc": "2026-12-22T01:00:00+00:00",
+  "cuando_utc": "2026-12-20T01:00:00+00:00",
   "video": "v/FIS-14.mp4"
  },
  {
@@ -188,8 +176,20 @@
    "tiktok",
    "youtube"
   ],
-  "cuando_utc": "2026-12-23T01:00:00+00:00",
+  "cuando_utc": "2026-12-22T01:00:00+00:00",
   "video": "v/QUI-02.mp4"
+ },
+ {
+  "id": "TEC-02",
+  "titulo": "Tu mensaje no viaja por satélite: viaja por el fondo del mar",
+  "texto": "Tu mensaje cruza el océano en menos de un segundo… por un cable en el fondo del mar. 🌊\n• Se parte en paquetes con origen, destino y número de orden.\n• Los routers mandan cada paquete por la mejor ruta del momento.\n• El DNS traduce nombres como \"ejemplo.com\" a números.\nMás del 95 % del tráfico entre continentes va por fibra óptica submarina. ¿Lo sabías?\n\n#viral #fyp #fy #tendencia #parati #ciencia #datoscuriosos #aprendeentiktok #tecnologia #internet",
+  "redes": [
+   "facebook",
+   "tiktok",
+   "youtube"
+  ],
+  "cuando_utc": "2026-12-23T01:00:00+00:00",
+  "video": "v/TEC-02.mp4"
  },
  {
   "id": "TIE-01",
