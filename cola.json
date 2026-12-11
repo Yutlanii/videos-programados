@@ -1,29 +1,5 @@
 [
  {
-  "id": "GEO-01",
-  "titulo": "¿Cómo sabe tu celular dónde estás? (incluso sin datos)",
-  "texto": "¿Cómo sabe tu celular dónde estás, incluso sin datos? 🛰️\n• Más de 30 satélites GPS envían, sin parar, su posición y la hora exacta.\n• Tu celular solo escucha: el tiempo que tarda la señal = la distancia.\n• Con 4 satélites calcula dónde estás… y hasta corrige la relatividad de Einstein.\n¿Sabías que tu ubicación es, en realidad, una medición de tiempo?\n\n#viral #fyp #fy #tendencia #parati #ciencia #datoscuriosos #aprendeentiktok #gps #geomática",
-  "redes": [
-   "facebook",
-   "tiktok",
-   "youtube"
-  ],
-  "cuando_utc": "2026-12-07T01:00:00+00:00",
-  "video": "v/GEO-01.mp4"
- },
- {
-  "id": "AST-01",
-  "titulo": "¿Qué es un año luz? (spoiler: no es tiempo)",
-  "texto": "¿Un año luz es tiempo? No: es una distancia. ✨\n• La luz viaja a casi 300 000 km por segundo: más de 7 vueltas a la Tierra en 1 segundo.\n• En un año recorre unos 9.5 billones de km.\n• La luz del Sol tarda 8 minutos en llegar; la de Andrómeda, 2.5 millones de años.\nCuando miras el cielo, ves el pasado. ¿Qué estrella te gustaría ver \"en vivo\"?\n\n#viral #fyp #fy #tendencia #parati #ciencia #datoscuriosos #aprendeentiktok #astronomía #espacio",
-  "redes": [
-   "facebook",
-   "tiktok",
-   "youtube"
-  ],
-  "cuando_utc": "2026-12-08T01:00:00+00:00",
-  "video": "v/AST-01.mp4"
- },
- {
   "id": "MED-01",
   "titulo": "¿Cómo funciona una vacuna? Entrenamiento para tu cuerpo",
   "texto": "¿Cómo te protege un pinchazo de algo que nunca has tenido? 💉\n• La vacuna le muestra a tu cuerpo una pieza inofensiva del microbio (o las instrucciones para fabricarla, como el ARNm).\n• Los linfocitos B fabrican anticuerpos y los T aprenden a reconocer células infectadas.\n• Quedan células de memoria: si llega el microbio real, respondes más rápido y con más fuerza.\n¿Qué tema del cuerpo humano quieres que explique después?\n\n#viral #fyp #fy #tendencia #parati #ciencia #datoscuriosos #aprendeentiktok #vacunas #salud",
@@ -84,18 +60,6 @@
   "video": "v/AST-03.mp4"
  },
  {
-  "id": "ZOO-01",
-  "titulo": "¿Cómo gira un gato en el aire sin apoyarse?",
-  "texto": "¿Cómo gira un gato en el aire sin nada de qué empujarse? 🐈\n• Su giro total (momento angular) es cero y no puede cambiar.\n• El truco: se dobla por la cintura y gira cada mitad por separado.\n• Patas encogidas = gira fácil; patas estiradas = casi no gira.\nEs un reflejo que aparece a las 3–4 semanas y lo guía el oído interno. ¿Tu gato siempre cae de pie?\n\n#viral #fyp #fy #tendencia #parati #ciencia #datoscuriosos #aprendeentiktok #gatos #física",
-  "redes": [
-   "facebook",
-   "tiktok",
-   "youtube"
-  ],
-  "cuando_utc": "2026-12-14T01:00:00+00:00",
-  "video": "v/ZOO-01.mp4"
- },
- {
   "id": "AST-04",
   "titulo": "¿Por qué la Luna cambia de forma cada noche?",
   "texto": "La Luna nunca cambia de forma: siempre tiene una mitad iluminada. 🌙\n• El Sol ilumina siempre la cara que mira hacia él.\n• Al girar alrededor de la Tierra, vemos esa mitad desde ángulos distintos.\n• Luna nueva, cuartos, llena… un ciclo de 29.5 días. Y no, no es la sombra de la Tierra.\n¿Cuál es tu fase favorita?\n\n#viral #fyp #fy #tendencia #parati #ciencia #datoscuriosos #aprendeentiktok #luna #astronomia",
@@ -104,44 +68,8 @@
    "tiktok",
    "youtube"
   ],
-  "cuando_utc": "2026-12-15T01:00:00+00:00",
+  "cuando_utc": "2026-12-14T01:00:00+00:00",
   "video": "v/AST-04.mp4"
- },
- {
-  "id": "TEC-01",
-  "titulo": "¿Cómo calienta un microondas? (pone a bailar al agua)",
-  "texto": "¿Cómo calienta un microondas sin fuego? 🔥\n• El magnetrón lanza ondas que cambian de sentido 2 450 millones de veces por segundo.\n• Las moléculas de agua giran para seguirlas, chocan y eso se vuelve calor.\n• La rejilla de la puerta no deja salir la onda, y la comida no se vuelve radiactiva.\n¿Alguna vez tu comida quedó fría en el centro?\n\n#viral #fyp #fy #tendencia #parati #ciencia #datoscuriosos #aprendeentiktok #tecnologia",
-  "redes": [
-   "facebook",
-   "tiktok",
-   "youtube"
-  ],
-  "cuando_utc": "2026-12-16T01:00:00+00:00",
-  "video": "v/TEC-01.mp4"
- },
- {
-  "id": "FIS-02",
-  "titulo": "¿Cómo vuela un avión de 400 toneladas?",
-  "texto": "¿Cómo se sostiene en el aire un avión de 400 toneladas? ✈️\n• El ala, curvada e inclinada, desvía muchísimo aire hacia abajo.\n• Por la 3ª ley de Newton, el aire empuja el ala hacia arriba.\n• Arriba del ala el aire va más rápido y hay menos presión.\nSpoiler: el mito de que \"el aire de arriba alcanza al de abajo\" es falso. ¿Lo habías escuchado?\n\n#viral #fyp #fy #tendencia #parati #ciencia #datoscuriosos #aprendeentiktok #fisica #aviones",
-  "redes": [
-   "facebook",
-   "tiktok",
-   "youtube"
-  ],
-  "cuando_utc": "2026-12-17T01:00:00+00:00",
-  "video": "v/FIS-02.mp4"
- },
- {
-  "id": "FIS-03",
-  "titulo": "¿Por qué nunca puedes llegar al arcoíris?",
-  "texto": "El arcoíris no está en un lugar del cielo: cada persona ve el suyo. 🌈\n• La luz blanca del Sol es una mezcla de colores.\n• Cada gota la dobla, la rebota y la separa: violeta más, rojo menos.\n• Ves los colores a 42° de la sombra de tu cabeza; por eso es un círculo.\n¿Alguna vez viste un arcoíris doble?\n\n#viral #fyp #fy #tendencia #parati #ciencia #datoscuriosos #aprendeentiktok #arcoiris #fisica",
-  "redes": [
-   "facebook",
-   "tiktok",
-   "youtube"
-  ],
-  "cuando_utc": "2026-12-18T01:00:00+00:00",
-  "video": "v/FIS-03.mp4"
  },
  {
   "id": "IA-02",
@@ -152,7 +80,7 @@
    "tiktok",
    "youtube"
   ],
-  "cuando_utc": "2026-12-19T01:00:00+00:00",
+  "cuando_utc": "2026-12-15T01:00:00+00:00",
   "video": "v/IA-02.mp4"
  },
  {
@@ -164,20 +92,44 @@
    "tiktok",
    "youtube"
   ],
-  "cuando_utc": "2026-12-20T01:00:00+00:00",
+  "cuando_utc": "2026-12-17T01:00:00+00:00",
   "video": "v/FIS-14.mp4"
  },
  {
-  "id": "ZOO-02",
-  "titulo": "¿Cómo le vuelve a crecer una pata al ajolote?",
-  "texto": "Si un ajolote pierde una pata, le vuelve a crecer completa. 🦎💗\n• Las células de la herida forman un blastema.\n• Vuelven a un estado joven y recuerdan qué parte construir.\n• Hueso, músculo, nervios y piel… sin cicatriz.\n• Solo vive libre en Xochimilco y está en peligro de extinción.\n¿Ya conocías al ajolote?\n\nModelo 3D base: \"Salamander\" por Poly by Google (CC-BY 3.0, poly.pizza).\n\n#viral #fyp #fy #tendencia #parati #ciencia #datoscuriosos #aprendeentiktok #ajolote #xochimilco",
+  "id": "FIS-03",
+  "titulo": "¿Por qué nunca puedes llegar al arcoíris?",
+  "texto": "El arcoíris no está en un lugar del cielo: cada persona ve el suyo. 🌈\n• La luz blanca del Sol es una mezcla de colores.\n• Cada gota la dobla, la rebota y la separa: violeta más, rojo menos.\n• Ves los colores a 42° de la sombra de tu cabeza; por eso es un círculo.\n¿Alguna vez viste un arcoíris doble?\n\n#viral #fyp #fy #tendencia #parati #ciencia #datoscuriosos #aprendeentiktok #arcoiris #fisica",
   "redes": [
    "facebook",
    "tiktok",
    "youtube"
   ],
-  "cuando_utc": "2026-12-21T01:00:00+00:00",
-  "video": "v/ZOO-02.mp4"
+  "cuando_utc": "2026-12-20T01:00:00+00:00",
+  "video": "v/FIS-03.mp4"
+ },
+ {
+  "id": "FIS-02",
+  "titulo": "¿Cómo vuela un avión de 400 toneladas?",
+  "texto": "¿Cómo se sostiene en el aire un avión de 400 toneladas? ✈️\n• El ala, curvada e inclinada, desvía muchísimo aire hacia abajo.\n• Por la 3ª ley de Newton, el aire empuja el ala hacia arriba.\n• Arriba del ala el aire va más rápido y hay menos presión.\nSpoiler: el mito de que \"el aire de arriba alcanza al de abajo\" es falso. ¿Lo habías escuchado?\n\n#viral #fyp #fy #tendencia #parati #ciencia #datoscuriosos #aprendeentiktok #fisica #aviones",
+  "redes": [
+   "facebook",
+   "tiktok",
+   "youtube"
+  ],
+  "cuando_utc": "2026-12-23T01:00:00+00:00",
+  "video": "v/FIS-02.mp4"
+ },
+ {
+  "id": "TEC-01",
+  "titulo": "¿Cómo calienta un microondas? (pone a bailar al agua)",
+  "texto": "¿Cómo calienta un microondas sin fuego? 🔥\n• El magnetrón lanza ondas que cambian de sentido 2 450 millones de veces por segundo.\n• Las moléculas de agua giran para seguirlas, chocan y eso se vuelve calor.\n• La rejilla de la puerta no deja salir la onda, y la comida no se vuelve radiactiva.\n¿Alguna vez tu comida quedó fría en el centro?\n\n#viral #fyp #fy #tendencia #parati #ciencia #datoscuriosos #aprendeentiktok #tecnologia",
+  "redes": [
+   "facebook",
+   "tiktok",
+   "youtube"
+  ],
+  "cuando_utc": "2026-12-26T01:00:00+00:00",
+  "video": "v/TEC-01.mp4"
  },
  {
   "id": "QUI-02",
@@ -188,80 +140,8 @@
    "tiktok",
    "youtube"
   ],
-  "cuando_utc": "2026-12-22T01:00:00+00:00",
+  "cuando_utc": "2026-12-27T01:00:00+00:00",
   "video": "v/QUI-02.mp4"
- },
- {
-  "id": "TEC-02",
-  "titulo": "Tu mensaje no viaja por satélite: viaja por el fondo del mar",
-  "texto": "Tu mensaje cruza el océano en menos de un segundo… por un cable en el fondo del mar. 🌊\n• Se parte en paquetes con origen, destino y número de orden.\n• Los routers mandan cada paquete por la mejor ruta del momento.\n• El DNS traduce nombres como \"ejemplo.com\" a números.\nMás del 95 % del tráfico entre continentes va por fibra óptica submarina. ¿Lo sabías?\n\n#viral #fyp #fy #tendencia #parati #ciencia #datoscuriosos #aprendeentiktok #tecnologia #internet",
-  "redes": [
-   "facebook",
-   "tiktok",
-   "youtube"
-  ],
-  "cuando_utc": "2026-12-23T01:00:00+00:00",
-  "video": "v/TEC-02.mp4"
- },
- {
-  "id": "TIE-01",
-  "titulo": "¿De dónde sale la lava del Popocatépetl?",
-  "texto": "¿De dónde sale la roca fundida de un volcán como el Popocatépetl? 🌋\n• La placa de Cocos se hunde bajo la de Norteamérica: subducción.\n• El agua que arrastra hace que el manto se derrita y forme magma.\n• El magma sube, se acumula y, con suficiente presión, ¡erupción!\nLas placas se mueven lo que crecen tus uñas. ¿Qué volcán te gustaría que explicara?\n\n#viral #fyp #fy #tendencia #parati #ciencia #datoscuriosos #aprendeentiktok #volcanes",
-  "redes": [
-   "facebook",
-   "tiktok",
-   "youtube"
-  ],
-  "cuando_utc": "2026-12-24T01:00:00+00:00",
-  "video": "v/TIE-01.mp4"
- },
- {
-  "id": "TIE-02",
-  "titulo": "¿Por qué en México tiembla casi todos los días?",
-  "texto": "México tiembla casi a diario. ¿Por qué aquí? 🌎\n• La Tierra está partida en placas que se mueven unos cm al año.\n• Frente al Pacífico, Cocos y Rivera se meten bajo Norteamérica (subducción).\n• Se atoran, acumulan energía y se sueltan de golpe: sismo.\n• En la CDMX se siente más: el antiguo lago amplifica las ondas.\n¿Dónde estabas en el último sismo fuerte?\n\n#viral #fyp #fy #tendencia #parati #ciencia #datoscuriosos #aprendeentiktok #sismos #mexico",
-  "redes": [
-   "facebook",
-   "tiktok",
-   "youtube"
-  ],
-  "cuando_utc": "2026-12-25T01:00:00+00:00",
-  "video": "v/TIE-02.mp4"
- },
- {
-  "id": "QUI-13",
-  "titulo": "¿Por qué lloras al cortar cebolla?",
-  "texto": "No es tristeza: es química. 🧅😢\n• La cebolla guarda moléculas con azufre y, separada, una enzima.\n• Al cortarla se mezclan y forman un gas que irrita tus ojos.\n• Tus ojos lloran para lavarlo. Es su defensa contra los animales.\n• Truco: enfríala y usa un cuchillo bien afilado.\n¿Cuál es tu truco para no llorar?\n\n#viral #fyp #fy #tendencia #parati #ciencia #datoscuriosos #aprendeentiktok #cebolla #cocina",
-  "redes": [
-   "facebook",
-   "tiktok",
-   "youtube"
-  ],
-  "cuando_utc": "2026-12-26T01:00:00+00:00",
-  "video": "v/QUI-13.mp4"
- },
- {
-  "id": "ZOO-12",
-  "titulo": "¿Cómo llega la mariposa monarca a México sin mapa?",
-  "texto": "Más de 4 000 km… y ninguna había hecho el viaje antes. 🦋\n• Usan el Sol como brújula.\n• En sus antenas tienen un reloj que corrige el rumbo según la hora.\n• Pasan el invierno por millones en los oyameles de Michoacán y el Edomex.\n¿Ya fuiste a un santuario de la monarca?\n\nModelo 3D: \"Monarch Butterfly\" por Paul Spooner (CC-BY 3.0, poly.pizza).\n\n#viral #fyp #fy #tendencia #parati #ciencia #datoscuriosos #aprendeentiktok #mariposamonarca #michoacan",
-  "redes": [
-   "facebook",
-   "tiktok",
-   "youtube"
-  ],
-  "cuando_utc": "2026-12-28T01:00:00+00:00",
-  "video": "v/ZOO-12.mp4"
- },
- {
-  "id": "TEC-30",
-  "titulo": "¿Por qué 60 FPS se ve mejor que 30?",
-  "texto": "Un videojuego no se mueve: son fotos fijas muy rápidas. 🎮\n• FPS = cuántos cuadros se dibujan por segundo.\n• A 30 FPS cada cuadro tiene 33 ms; a 60, solo 16.\n• Más cuadros = saltos más pequeños = movimiento más suave.\n• Y tu botón llega antes a la pantalla.\n¿Tú juegas a 30, 60 o más?\n\n#viral #fyp #fy #tendencia #parati #ciencia #datoscuriosos #aprendeentiktok #videojuegos #gamer",
-  "redes": [
-   "facebook",
-   "tiktok",
-   "youtube"
-  ],
-  "cuando_utc": "2026-12-31T01:00:00+00:00",
-  "video": "v/TEC-30.mp4"
  },
  {
   "id": "QUI-19",
@@ -274,17 +154,5 @@
   ],
   "cuando_utc": "2027-01-01T01:00:00+00:00",
   "video": "v/QUI-19.mp4"
- },
- {
-  "id": "MED-13",
-  "titulo": "¿Qué pasa en tu cuerpo cuando te da hipo?",
-  "texto": "Hip. Hip. ¿Qué está pasando dentro de ti? 🫁\n• Tu diafragma se contrae de golpe, sin avisar.\n• Una fracción de segundo después se cierran tus cuerdas vocales: ese choque es el «hip».\n• Lo disparan comer rápido, bebidas con gas o cambios de temperatura.\n¿Cuál es tu remedio favorito contra el hipo?\n\n#viral #fyp #fy #tendencia #parati #ciencia #datoscuriosos #aprendeentiktok #hipo #cuerpohumano",
-  "redes": [
-   "facebook",
-   "tiktok",
-   "youtube"
-  ],
-  "cuando_utc": "2027-01-04T01:00:00+00:00",
-  "video": "v/MED-13.mp4"
  }
 ]
