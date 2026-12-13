@@ -1,0 +1,326 @@
+[
+ {
+  "id": "IA-01",
+  "titulo": "¿Cómo \"piensa\" una IA que conversa? Es más simple de lo que crees",
+  "texto": "¿Una IA que conversa realmente piensa? 🤖\n• Parte tu texto en tókens y los convierte en números.\n• Calcula qué tóken es más probable que siga, lo agrega… y repite.\n• Aprendió leyendo muchísimo texto; por eso a veces \"alucina\": genera lo más probable, no necesariamente lo verdadero.\n¿Qué te gustaría saber de la IA?\n\n#viral #fyp #fy #tendencia #parati #ciencia #datoscuriosos #aprendeentiktok #inteligenciaartificial #IA",
+  "redes": [
+   "facebook",
+   "tiktok",
+   "youtube"
+  ],
+  "cuando_utc": "2026-12-11T01:00:00+00:00",
+  "video": "v/IA-01.mp4"
+ },
+ {
+  "id": "AST-02",
+  "titulo": "¿Por qué hay estaciones? (no es la distancia al Sol)",
+  "texto": "¿En verano estamos más cerca del Sol? No. 🌍\n• La Tierra está más cerca del Sol a principios de enero, en pleno invierno del norte.\n• La clave es su inclinación de 23.5°, que apunta siempre hacia el mismo lugar.\n• Rayos directos = verano; rayos oblicuos y días cortos = invierno.\nPor eso cuando en México es verano, en Argentina es invierno. ¿De dónde nos ves?\n\n#viral #fyp #fy #tendencia #parati #ciencia #datoscuriosos #aprendeentiktok #astronomía #estaciones",
+  "redes": [
+   "facebook",
+   "tiktok",
+   "youtube"
+  ],
+  "cuando_utc": "2026-12-12T01:00:00+00:00",
+  "video": "v/AST-02.mp4"
+ },
+ {
+  "id": "AST-03",
+  "titulo": "¿Qué es un agujero negro? (no es un agujero)",
+  "texto": "Un agujero negro no es un agujero: es lo contrario. 🕳️\n• Es muchísima masa en muy poco espacio.\n• Desde el horizonte de eventos, ni la luz puede escapar.\n• Si el Sol fuera un agujero negro de la misma masa, la Tierra seguiría en su órbita… a oscuras.\nEn el centro de nuestra galaxia hay uno de 4 millones de soles. ¿Qué te preguntarías de él?\n\n#viral #fyp #fy #tendencia #parati #ciencia #datoscuriosos #aprendeentiktok #astronomia #espacio",
+  "redes": [
+   "facebook",
+   "tiktok",
+   "youtube"
+  ],
+  "cuando_utc": "2026-12-13T01:00:00+00:00",
+  "video": "v/AST-03.mp4"
+ },
+ {
+  "id": "AST-04",
+  "titulo": "¿Por qué la Luna cambia de forma cada noche?",
+  "texto": "La Luna nunca cambia de forma: siempre tiene una mitad iluminada. 🌙\n• El Sol ilumina siempre la cara que mira hacia él.\n• Al girar alrededor de la Tierra, vemos esa mitad desde ángulos distintos.\n• Luna nueva, cuartos, llena… un ciclo de 29.5 días. Y no, no es la sombra de la Tierra.\n¿Cuál es tu fase favorita?\n\n#viral #fyp #fy #tendencia #parati #ciencia #datoscuriosos #aprendeentiktok #luna #astronomia",
+  "redes": [
+   "facebook",
+   "tiktok",
+   "youtube"
+  ],
+  "cuando_utc": "2026-12-14T01:00:00+00:00",
+  "video": "v/AST-04.mp4"
+ },
+ {
+  "id": "IA-02",
+  "titulo": "¿Cómo aprende una IA a reconocer un gato?",
+  "texto": "Nadie le escribe a una IA las reglas para reconocer un gato. 🤖🐱\n• Una red neuronal multiplica números por \"pesos\" y los suma.\n• Al principio se equivoca; se mide el error y se ajusta cada peso un poquito.\n• Millones de fotos después, detecta orejas, bigotes y formas sola.\nAprender, para una máquina, es equivocarse cada vez menos. ¿Qué otro tema de IA quieres ver?\n\n#viral #fyp #fy #tendencia #parati #ciencia #datoscuriosos #aprendeentiktok #inteligenciaartificial #IA",
+  "redes": [
+   "facebook",
+   "tiktok",
+   "youtube"
+  ],
+  "cuando_utc": "2026-12-15T01:00:00+00:00",
+  "video": "v/IA-02.mp4"
+ },
+ {
+  "id": "AST-26",
+  "titulo": "¿Por qué flotan los astronautas?",
+  "texto": "Los astronautas NO flotan porque no haya gravedad. 🚀\n• A 400 km de altura la gravedad sigue siendo ~90 % de la de aquí.\n• La estación y todo lo de adentro van cayendo juntos.\n• Avanzan de lado a ~28 000 km/h, así que nunca llegan al suelo.\n• Eso es una órbita: caer alrededor de la Tierra, una vuelta cada hora y media.\n¿Te subirías a la Estación Espacial?\n\nModelos 3D: \"International Space Station\" por Poly by Google (CC-BY 3.0, poly.pizza) y \"Astronaut\" por Quaternius (CC0).\n\n#viral #fyp #fy #tendencia #parati #ciencia #datoscuriosos #aprendeentiktok #astronautas #espacio",
+  "redes": [
+   "facebook",
+   "tiktok",
+   "youtube"
+  ],
+  "cuando_utc": "2026-12-16T01:00:00+00:00",
+  "video": "v/AST-26.mp4"
+ },
+ {
+  "id": "FIS-14",
+  "titulo": "¿Por qué tu café nunca se calienta solo?",
+  "texto": "Tu café siempre se enfría. La razón: la entropía. ☕\n• No es \"desorden\": cuenta de cuántas formas se puede acomodar la energía.\n• 100 monedas: todas sol = 1 forma; mitad y mitad = 10²⁹ formas.\n• Lo más probable gana: la energía se reparte y el tiempo tiene dirección.\n¿Qué otro concepto de física quieres entender?\n\n#viral #fyp #fy #tendencia #parati #ciencia #datoscuriosos #aprendeentiktok #entropia #fisica",
+  "redes": [
+   "facebook",
+   "tiktok",
+   "youtube"
+  ],
+  "cuando_utc": "2026-12-17T01:00:00+00:00",
+  "video": "v/FIS-14.mp4"
+ },
+ {
+  "id": "AST-19",
+  "titulo": "¿Qué es una estrella de neutrones?",
+  "texto": "Toda la masa del Sol en una bola del tamaño de una ciudad. 🌟\n• Nace del colapso de una estrella gigante (supernova).\n• La gravedad junta electrones y protones → neutrones.\n• Mide ~20 km y una cucharadita pesaría miles de millones de toneladas.\n• Algunas giran cientos de veces por segundo: los púlsares.\n¿Qué otro objeto del espacio quieres que explique?\n\n#viral #fyp #fy #tendencia #parati #ciencia #datoscuriosos #aprendeentiktok #astronomia #espacio",
+  "redes": [
+   "facebook",
+   "tiktok",
+   "youtube"
+  ],
+  "cuando_utc": "2026-12-18T01:00:00+00:00",
+  "video": "v/AST-19.mp4"
+ },
+ {
+  "id": "FIS-15",
+  "titulo": "¿Por qué el tiempo pasa más lento si vas rápido?",
+  "texto": "Si viajas muy rápido, tu reloj va más lento. Y se ha medido. ⏱️\n• La luz siempre se mide a la misma velocidad.\n• En un reloj de luz que se mueve, el rayo recorre más camino → cada tic tarda más.\n• Los muones llegan al suelo gracias a esto.\n• Los satélites GPS lo corrigen; sin el ajuste, tu ubicación se desviaría kilómetros al día.\n¿Te gustaría viajar al futuro?\n\n#viral #fyp #fy #tendencia #parati #ciencia #datoscuriosos #aprendeentiktok #fisica #relatividad",
+  "redes": [
+   "facebook",
+   "tiktok",
+   "youtube"
+  ],
+  "cuando_utc": "2026-12-19T01:00:00+00:00",
+  "video": "v/FIS-15.mp4"
+ },
+ {
+  "id": "FIS-03",
+  "titulo": "¿Por qué nunca puedes llegar al arcoíris?",
+  "texto": "El arcoíris no está en un lugar del cielo: cada persona ve el suyo. 🌈\n• La luz blanca del Sol es una mezcla de colores.\n• Cada gota la dobla, la rebota y la separa: violeta más, rojo menos.\n• Ves los colores a 42° de la sombra de tu cabeza; por eso es un círculo.\n¿Alguna vez viste un arcoíris doble?\n\n#viral #fyp #fy #tendencia #parati #ciencia #datoscuriosos #aprendeentiktok #arcoiris #fisica",
+  "redes": [
+   "facebook",
+   "tiktok",
+   "youtube"
+  ],
+  "cuando_utc": "2026-12-20T01:00:00+00:00",
+  "video": "v/FIS-03.mp4"
+ },
+ {
+  "id": "AST-14",
+  "titulo": "¿Qué tan grande es el Sistema Solar?",
+  "texto": "Los dibujos del Sistema Solar te engañan. 🪐\n• Si el Sol midiera 1 metro, la Tierra sería un garbanzo a 107 m.\n• Júpiter: una toronja a más de medio kilómetro.\n• Neptuno: una canica a 3 km.\n• La estrella más cercana: a ~29 000 km.\n¿Te imaginabas tanto vacío?\n\n#viral #fyp #fy #tendencia #parati #ciencia #datoscuriosos #aprendeentiktok #sistemasolar #espacio",
+  "redes": [
+   "facebook",
+   "tiktok",
+   "youtube"
+  ],
+  "cuando_utc": "2026-12-21T01:00:00+00:00",
+  "video": "v/AST-14.mp4"
+ },
+ {
+  "id": "AST-09",
+  "titulo": "¿Por qué Plutón dejó de ser planeta?",
+  "texto": "Plutón no cambió: cambió la definición de planeta. 🪐\n• Fue el noveno planeta de 1930 a 2006.\n• Vive en el cinturón de Kuiper, lleno de mundos parecidos.\n• En 2005 encontraron a Eris, con más masa que Plutón.\n• Regla 3: limpiar su órbita. Plutón no la cumple → planeta enano.\n¿Plutón debería seguir siendo planeta?\n\n#viral #fyp #fy #tendencia #parati #ciencia #datoscuriosos #aprendeentiktok #pluton #astronomia",
+  "redes": [
+   "facebook",
+   "tiktok",
+   "youtube"
+  ],
+  "cuando_utc": "2026-12-22T01:00:00+00:00",
+  "video": "v/AST-09.mp4"
+ },
+ {
+  "id": "FIS-02",
+  "titulo": "¿Cómo vuela un avión de 400 toneladas?",
+  "texto": "¿Cómo se sostiene en el aire un avión de 400 toneladas? ✈️\n• El ala, curvada e inclinada, desvía muchísimo aire hacia abajo.\n• Por la 3ª ley de Newton, el aire empuja el ala hacia arriba.\n• Arriba del ala el aire va más rápido y hay menos presión.\nSpoiler: el mito de que \"el aire de arriba alcanza al de abajo\" es falso. ¿Lo habías escuchado?\n\n#viral #fyp #fy #tendencia #parati #ciencia #datoscuriosos #aprendeentiktok #fisica #aviones",
+  "redes": [
+   "facebook",
+   "tiktok",
+   "youtube"
+  ],
+  "cuando_utc": "2026-12-23T01:00:00+00:00",
+  "video": "v/FIS-02.mp4"
+ },
+ {
+  "id": "AST-22",
+  "titulo": "¿Qué es la materia oscura?",
+  "texto": "Casi toda la materia del universo no la podemos ver. 🌌\n• Las estrellas de las orillas de las galaxias giran casi igual de rápido que las del centro.\n• Vera Rubin lo midió en los años 70.\n• Algo invisible les da gravedad extra: materia oscura.\n• Hay ~5 veces más que materia normal, y no sabemos de qué está hecha.\n¿De qué crees que está hecha?\n\n#viral #fyp #fy #tendencia #parati #ciencia #datoscuriosos #aprendeentiktok #materiaoscura #astronomia",
+  "redes": [
+   "facebook",
+   "tiktok",
+   "youtube"
+  ],
+  "cuando_utc": "2026-12-24T01:00:00+00:00",
+  "video": "v/AST-22.mp4"
+ },
+ {
+  "id": "AST-07",
+  "titulo": "¿Cómo brilla el Sol?",
+  "texto": "El Sol no es fuego: brilla porque junta átomos. ☀️\n• En su centro hay ~15 millones de °C.\n• Los núcleos de hidrógeno chocan y se unen: fusión nuclear.\n• 4 hidrógenos → 1 helio que pesa un poquito menos. Esa masa se vuelve energía (E = mc²).\n• Cada segundo convierte ~4 millones de toneladas de masa en luz; le quedan ~5 000 millones de años.\n¿Sabías que el Sol no es fuego?\n\n#viral #fyp #fy #tendencia #parati #ciencia #datoscuriosos #aprendeentiktok #sol #fisica",
+  "redes": [
+   "facebook",
+   "tiktok",
+   "youtube"
+  ],
+  "cuando_utc": "2026-12-25T01:00:00+00:00",
+  "video": "v/AST-07.mp4"
+ },
+ {
+  "id": "TEC-01",
+  "titulo": "¿Cómo calienta un microondas? (pone a bailar al agua)",
+  "texto": "¿Cómo calienta un microondas sin fuego? 🔥\n• El magnetrón lanza ondas que cambian de sentido 2 450 millones de veces por segundo.\n• Las moléculas de agua giran para seguirlas, chocan y eso se vuelve calor.\n• La rejilla de la puerta no deja salir la onda, y la comida no se vuelve radiactiva.\n¿Alguna vez tu comida quedó fría en el centro?\n\n#viral #fyp #fy #tendencia #parati #ciencia #datoscuriosos #aprendeentiktok #tecnologia",
+  "redes": [
+   "facebook",
+   "tiktok",
+   "youtube"
+  ],
+  "cuando_utc": "2026-12-26T01:00:00+00:00",
+  "video": "v/TEC-01.mp4"
+ },
+ {
+  "id": "QUI-02",
+  "titulo": "¿Cómo sabemos que un hueso tiene 10 000 años?",
+  "texto": "Un hueso tiene un reloj escondido en sus átomos. ⏳\n• Todo ser vivo tiene la misma proporción de carbono-14 que el aire.\n• Al morir deja de absorberlo, y cada 5 730 años queda la mitad.\n• Para los dinosaurios se usan otros relojes, como el del uranio.\nEl C-14 sirve hasta unos 50 000 años. ¿Qué fósil te gustaría fechar?\n\n#viral #fyp #fy #tendencia #parati #ciencia #datoscuriosos #aprendeentiktok #quimica #fosiles",
+  "redes": [
+   "facebook",
+   "tiktok",
+   "youtube"
+  ],
+  "cuando_utc": "2026-12-27T01:00:00+00:00",
+  "video": "v/QUI-02.mp4"
+ },
+ {
+  "id": "TEC-02",
+  "titulo": "Tu mensaje no viaja por satélite: viaja por el fondo del mar",
+  "texto": "Tu mensaje cruza el océano en menos de un segundo… por un cable en el fondo del mar. 🌊\n• Se parte en paquetes con origen, destino y número de orden.\n• Los routers mandan cada paquete por la mejor ruta del momento.\n• El DNS traduce nombres como \"ejemplo.com\" a números.\nMás del 95 % del tráfico entre continentes va por fibra óptica submarina. ¿Lo sabías?\n\n#viral #fyp #fy #tendencia #parati #ciencia #datoscuriosos #aprendeentiktok #tecnologia #internet",
+  "redes": [
+   "facebook",
+   "tiktok",
+   "youtube"
+  ],
+  "cuando_utc": "2026-12-28T01:00:00+00:00",
+  "video": "v/TEC-02.mp4"
+ },
+ {
+  "id": "TEC-30",
+  "titulo": "¿Por qué 60 FPS se ve mejor que 30?",
+  "texto": "Un videojuego no se mueve: son fotos fijas muy rápidas. 🎮\n• FPS = cuántos cuadros se dibujan por segundo.\n• A 30 FPS cada cuadro tiene 33 ms; a 60, solo 16.\n• Más cuadros = saltos más pequeños = movimiento más suave.\n• Y tu botón llega antes a la pantalla.\n¿Tú juegas a 30, 60 o más?\n\n#viral #fyp #fy #tendencia #parati #ciencia #datoscuriosos #aprendeentiktok #videojuegos #gamer",
+  "redes": [
+   "facebook",
+   "tiktok",
+   "youtube"
+  ],
+  "cuando_utc": "2026-12-29T01:00:00+00:00",
+  "video": "v/TEC-30.mp4"
+ },
+ {
+  "id": "AST-05",
+  "titulo": "¿Por qué vemos siempre la misma cara de la Luna?",
+  "texto": "La Luna sí gira… y por eso siempre nos muestra la misma cara. 🌕\n• Tarda ~27 días en darle la vuelta a la Tierra y lo mismo en girar sobre su eje.\n• La gravedad de la Tierra la estiró y frenó su giro hasta sincronizarlo.\n• Se llama acoplamiento de marea.\n• El \"lado oscuro\" recibe tanta luz como este; se fotografió por primera vez en 1959.\n¿Sabías que la Luna sí gira?\n\n#viral #fyp #fy #tendencia #parati #ciencia #datoscuriosos #aprendeentiktok #luna #astronomia",
+  "redes": [
+   "facebook",
+   "tiktok",
+   "youtube"
+  ],
+  "cuando_utc": "2026-12-30T01:00:00+00:00",
+  "video": "v/AST-05.mp4"
+ },
+ {
+  "id": "AST-15",
+  "titulo": "¿Por qué Venus es más caliente que Mercurio?",
+  "texto": "Venus está casi al doble de lejos del Sol que Mercurio… y es más caliente. 🔥\n• Mercurio: ~430 °C de día y ~−180 °C de noche (no tiene aire).\n• Venus: ~465 °C de día y de noche; derrite el plomo.\n• Su atmósfera es casi todo CO₂, con 90 veces la presión de la Tierra.\n• Efecto invernadero desbocado: el calor entra y no puede salir.\n¿Qué planeta quieres que explique después?\n\n#viral #fyp #fy #tendencia #parati #ciencia #datoscuriosos #aprendeentiktok #venus #astronomia",
+  "redes": [
+   "facebook",
+   "tiktok",
+   "youtube"
+  ],
+  "cuando_utc": "2026-12-31T01:00:00+00:00",
+  "video": "v/AST-15.mp4"
+ },
+ {
+  "id": "QUI-19",
+  "titulo": "¿De dónde salen los colores de los fuegos artificiales?",
+  "texto": "Los colores de los fuegos artificiales salen de los átomos. 🎆\n• El calor sube los electrones de cada metal a un nivel más alto.\n• Al bajar sueltan luz de un color exacto.\n• Estroncio = rojo · bario = verde · cobre = azul · sodio = amarillo.\n¡Feliz año nuevo! ¿Cuál es tu color favorito en el cielo?\n\n#viral #fyp #fy #tendencia #parati #ciencia #datoscuriosos #aprendeentiktok #añonuevo #quimica",
+  "redes": [
+   "facebook",
+   "tiktok",
+   "youtube"
+  ],
+  "cuando_utc": "2027-01-01T01:00:00+00:00",
+  "video": "v/QUI-19.mp4"
+ },
+ {
+  "id": "AST-24",
+  "titulo": "¿Cómo encontramos planetas en otras estrellas?",
+  "texto": "Conocemos más de 6 000 planetas en otras estrellas… y casi a ninguno lo hemos visto. 🔭\n• Tránsito: el planeta pasa enfrente y el brillo de la estrella baja un poquito.\n• Cuánto baja nos dice su tamaño (Júpiter ~1 %, la Tierra ~100 veces menos).\n• Bamboleo: el planeta jala a su estrella y su luz se corre al azul y al rojo.\n• Así se halló 51 Pegasi b en 1995: Nobel de Física 2019.\n¿Crees que hay vida en alguno de ellos?\n\n#viral #fyp #fy #tendencia #parati #ciencia #datoscuriosos #aprendeentiktok #exoplanetas #astronomia",
+  "redes": [
+   "facebook",
+   "tiktok",
+   "youtube"
+  ],
+  "cuando_utc": "2027-01-02T01:00:00+00:00",
+  "video": "v/AST-24.mp4"
+ },
+ {
+  "id": "FIS-16",
+  "titulo": "¿Qué significa E = mc²?",
+  "texto": "Un solo gramo de materia guarda más energía que la bomba de Hiroshima. ⚛️\n• E = energía, m = masa, c = velocidad de la luz (300 000 km/s).\n• c² es enorme: 90 mil billones. Poca masa = muchísima energía.\n• El Sol pierde ~4 millones de toneladas de masa por segundo y la convierte en luz.\n• Casi toda tu masa viene de la energía que une a los quarks.\n¿Qué fórmula quieres que explique después?\n\n#viral #fyp #fy #tendencia #parati #ciencia #datoscuriosos #aprendeentiktok #fisica #einstein",
+  "redes": [
+   "facebook",
+   "tiktok",
+   "youtube"
+  ],
+  "cuando_utc": "2027-01-03T01:00:00+00:00",
+  "video": "v/FIS-16.mp4"
+ },
+ {
+  "id": "AST-06",
+  "titulo": "¿Qué causa las mareas?",
+  "texto": "La Luna está a 384 400 km y aun así mueve los océanos dos veces al día. 🌊\n• Su gravedad jala más fuerte el lado cercano de la Tierra que el lejano.\n• Eso estira el océano en dos jorobas: hacia la Luna y del lado contrario.\n• La Tierra gira debajo: dos mareas altas y dos bajas al día.\n• Con el Sol alineado (luna nueva o llena) llegan las mareas vivas.\n¿Desde qué playa nos ves?\n\n#viral #fyp #fy #tendencia #parati #ciencia #datoscuriosos #aprendeentiktok #mareas #luna",
+  "redes": [
+   "facebook",
+   "tiktok",
+   "youtube"
+  ],
+  "cuando_utc": "2027-01-04T01:00:00+00:00",
+  "video": "v/AST-06.mp4"
+ },
+ {
+  "id": "AST-30",
+  "titulo": "¿Qué son las ondas gravitacionales?",
+  "texto": "En 2015 medimos cómo el espacio se estiraba menos que el ancho de un protón. 🌌\n• Einstein las predijo en 1916: la gravedad curva el espacio-tiempo.\n• Dos agujeros negros (~36 y ~29 soles) chocaron a 1 300 millones de años luz.\n• LIGO: brazos de 4 km y un láser que mide su largo con precisión increíble.\n• El hallazgo ganó el Nobel de Física 2017.\n¿Sabías que el espacio puede vibrar?\n\n#viral #fyp #fy #tendencia #parati #ciencia #datoscuriosos #aprendeentiktok #astronomia #agujerosnegros",
+  "redes": [
+   "facebook",
+   "tiktok",
+   "youtube"
+  ],
+  "cuando_utc": "2027-01-05T01:00:00+00:00",
+  "video": "v/AST-30.mp4"
+ },
+ {
+  "id": "AST-17",
+  "titulo": "¿Cómo nace una estrella?",
+  "texto": "Cada estrella del cielo, incluido el Sol, nació dentro de una nube oscura y helada. ✨\n• Nubes moleculares: gas y polvo a ~−260 °C.\n• Algo las sacude y la gravedad junta el gas, que se calienta.\n• Primero una protoestrella; a ~10 millones de grados empieza la fusión.\n• Del disco que sobra nacen los planetas: así se formó el Sistema Solar hace ~4 600 millones de años.\n¿Qué quieres saber del universo?\n\n#viral #fyp #fy #tendencia #parati #ciencia #datoscuriosos #aprendeentiktok #estrellas #astronomia",
+  "redes": [
+   "facebook",
+   "tiktok",
+   "youtube"
+  ],
+  "cuando_utc": "2027-01-06T01:00:00+00:00",
+  "video": "v/AST-17.mp4"
+ }
+]
