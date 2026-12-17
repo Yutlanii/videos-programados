@@ -274,5 +274,41 @@
   ],
   "cuando_utc": "2027-01-06T01:00:00+00:00",
   "video": "v/AST-17.mp4"
+ },
+ {
+  "id": "AST-18",
+  "titulo": "¿Qué es una supernova?",
+  "texto": "¿Qué es una supernova?\nEs la explosión de una estrella gigante… y de ahí vienes tú. 💥\n• Las estrellas de más de 8 soles fusionan elementos cada vez más pesados hasta llegar al hierro.\n• El hierro ya no da energía: el centro se desploma en menos de un segundo y la estrella estalla.\n• Por semanas puede brillar más que toda su galaxia.\n• El calcio de tus huesos y el hierro de tu sangre salieron de estrellas así.\n¿Sabías que estás hecho de restos de estrellas?\n\nImágenes: NASA, ESA, CSA, STScI (JWST y Hubble).\n\n#supernova #astronomia #espacio #jameswebb #ciencia",
+  "redes": [
+   "facebook",
+   "tiktok",
+   "youtube"
+  ],
+  "cuando_utc": "2027-01-07T01:00:00+00:00",
+  "video": "v/AST-18.mp4"
+ },
+ {
+  "id": "AST-13",
+  "titulo": "¿Qué es la Vía Láctea?",
+  "texto": "¿Qué es la Vía Láctea?\nEsa franja de luz en el cielo es nuestra galaxia… vista desde adentro. 🌌\n• Es un disco de 100 a 400 mil millones de estrellas y unos 100 000 años luz.\n• Vivimos en el brazo de Orión, a 26 000 años luz del centro.\n• En el centro hay un agujero negro de 4 millones de soles: Sagitario A*.\n• El Sol tarda 230 millones de años en darle una vuelta.\n¿Alguna vez la has visto a simple vista?\n\nImágenes: ESO/S. Brunier, EHT Collaboration, NASA/JPL-Caltech.\n\n#vialactea #astronomia #galaxia #espacio #ciencia",
+  "redes": [
+   "facebook",
+   "tiktok",
+   "youtube"
+  ],
+  "cuando_utc": "2027-01-08T01:00:00+00:00",
+  "video": "v/AST-13.mp4"
+ },
+ {
+  "id": "AST-16",
+  "titulo": "¿Hay agua en otros mundos?",
+  "texto": "¿Hay agua en otros mundos?\nPuede que una luna de Júpiter tenga más agua que todos nuestros océanos. 🌊\n• Europa esconde un océano bajo su hielo, de hasta 100 km de profundidad.\n• Encélado, luna de Saturno, lanza chorros de agua al espacio; Cassini los atravesó.\n• En ellos hay sal, compuestos orgánicos y fósforo.\n• Marte guarda hielo en sus polos y en cráteres como Korolev.\n¿Crees que encontraremos vida en Europa?\n\nImágenes: NASA/JPL-Caltech, ESA/DLR/FU Berlin.\n\n#europa #astronomia #espacio #nasa #ciencia",
+  "redes": [
+   "facebook",
+   "tiktok",
+   "youtube"
+  ],
+  "cuando_utc": "2027-01-09T01:00:00+00:00",
+  "video": "v/AST-16.mp4"
  }
 ]
