@@ -1,17 +1,5 @@
 [
  {
-  "id": "IA-02",
-  "titulo": "¿Cómo aprende una IA a reconocer un gato?",
-  "texto": "Nadie le escribe a una IA las reglas para reconocer un gato. 🤖🐱\n• Una red neuronal multiplica números por \"pesos\" y los suma.\n• Al principio se equivoca; se mide el error y se ajusta cada peso un poquito.\n• Millones de fotos después, detecta orejas, bigotes y formas sola.\nAprender, para una máquina, es equivocarse cada vez menos. ¿Qué otro tema de IA quieres ver?\n\n#viral #fyp #fy #tendencia #parati #ciencia #datoscuriosos #aprendeentiktok #inteligenciaartificial #IA",
-  "redes": [
-   "facebook",
-   "tiktok",
-   "youtube"
-  ],
-  "cuando_utc": "2026-12-15T01:00:00+00:00",
-  "video": "v/IA-02.mp4"
- },
- {
   "id": "AST-26",
   "titulo": "¿Por qué flotan los astronautas?",
   "texto": "Los astronautas NO flotan porque no haya gravedad. 🚀\n• A 400 km de altura la gravedad sigue siendo ~90 % de la de aquí.\n• La estación y todo lo de adentro van cayendo juntos.\n• Avanzan de lado a ~28 000 km/h, así que nunca llegan al suelo.\n• Eso es una órbita: caer alrededor de la Tierra, una vuelta cada hora y media.\n¿Te subirías a la Estación Espacial?\n\nModelos 3D: \"International Space Station\" por Poly by Google (CC-BY 3.0, poly.pizza) y \"Astronaut\" por Quaternius (CC0).\n\n#viral #fyp #fy #tendencia #parati #ciencia #datoscuriosos #aprendeentiktok #astronautas #espacio",
@@ -310,5 +298,53 @@
   ],
   "cuando_utc": "2027-01-09T01:00:00+00:00",
   "video": "v/AST-16.mp4"
+ },
+ {
+  "id": "AST-08",
+  "titulo": "¿Cómo ocurre un eclipse?",
+  "texto": "¿Cómo ocurre un eclipse?\nUna coincidencia increíble entre el Sol y la Luna. 🌑\n• El Sol es ~400 veces más grande que la Luna… y está ~400 veces más lejos: se ven del mismo tamaño.\n• No hay eclipse cada mes porque la órbita de la Luna está inclinada unos 5°.\n• En un eclipse de Luna, la Luna se pone roja con la luz de todos los amaneceres y atardeceres de la Tierra.\n• La Luna se aleja 3.8 cm por año: algún día ya no habrá eclipses totales.\n¿Ya viste un eclipse total en persona?\n\nImágenes: NASA (A. Gemignani, J. Kowsky, Estación Espacial Internacional).\n\n#eclipse #eclipsesolar #luna #astronomia #ciencia",
+  "redes": [
+   "facebook",
+   "tiktok",
+   "youtube"
+  ],
+  "cuando_utc": "2027-01-10T01:00:00+00:00",
+  "video": "v/AST-08.mp4"
+ },
+ {
+  "id": "AST-11",
+  "titulo": "¿Qué es una estrella fugaz?",
+  "texto": "¿Qué es una estrella fugaz?\nNo es una estrella: es un grano de polvo. ☄️\n• Entra a la atmósfera a unos 200 000 km/h (las Perseidas) y se vaporiza a ~100 km de altura.\n• Lo que brilla es el aire encendido a su alrededor.\n• Las lluvias de estrellas pasan cuando la Tierra cruza el polvo que dejó un cometa: Perseidas en agosto, Gemínidas en diciembre.\n¿Cuál es la estrella fugaz más brillante que has visto?\n\nImágenes: NASA (Bill Ingalls; Scott Kelly desde la Estación Espacial).\n\n#estrellafugaz #perseidas #lluviadeestrellas #astronomia #espacio",
+  "redes": [
+   "facebook",
+   "tiktok",
+   "youtube"
+  ],
+  "cuando_utc": "2027-01-11T01:00:00+00:00",
+  "video": "v/AST-11.mp4"
+ },
+ {
+  "id": "AST-25",
+  "titulo": "¿Cómo llega una nave a Marte?",
+  "texto": "¿Cómo llega una nave a Marte?\nNo apuntas a Marte: apuntas a donde va a estar. 🚀\n• La nave ya viaja con la Tierra a más de 100 000 km/h alrededor del Sol.\n• Un empujón la pone en una elipse que toca la órbita de Marte del otro lado del Sol.\n• La ventana para salir se abre cada 26 meses; el viaje dura unos 7 meses.\n• Perseverance: despegó en julio de 2020 y aterrizó en febrero de 2021.\n¿Te gustaría ver Marte de cerca algún día?\n\nImágenes: NASA, NASA/JPL-Caltech/MSSS, NASA/JPL-Caltech/University of Arizona.\n\n#marte #perseverance #nasa #astronomia #espacio",
+  "redes": [
+   "facebook",
+   "tiktok",
+   "youtube"
+  ],
+  "cuando_utc": "2027-01-12T01:00:00+00:00",
+  "video": "v/AST-25.mp4"
+ },
+ {
+  "id": "AST-29",
+  "titulo": "¿Cómo ve un telescopio lo invisible?",
+  "texto": "¿Cómo ve un telescopio espacial lo invisible?\nCon luz que tus ojos no pueden ver: el infrarrojo. 🔭\n• La luz visible se queda atrapada en el polvo; el infrarrojo lo atraviesa y deja ver estrellas naciendo.\n• El espejo del James Webb mide 6.5 m y está cubierto de oro.\n• Su parasol, del tamaño de una cancha de tenis, lo mantiene a más de 200 °C bajo cero.\n• La luz de las galaxias más lejanas llega estirada… convertida en infrarrojo.\n¿Qué foto del James Webb es tu favorita?\n\nImágenes: NASA, ESA, CSA, STScI; Hubble Heritage Team; NASA/Goddard/Chris Gunn.\n\n#jameswebb #telescopio #infrarrojo #astronomia #espacio",
+  "redes": [
+   "facebook",
+   "tiktok",
+   "youtube"
+  ],
+  "cuando_utc": "2027-01-13T01:00:00+00:00",
+  "video": "v/AST-29.mp4"
  }
 ]
