@@ -123,8 +123,9 @@ def reintentar(cola, hecho, C, ahora):
             hecho[clave] = {"post": pid, "cuando": nuevo.isoformat(), "programado": ahora.isoformat(),
                             "reintento": v.get("reintento", 0) + 1, "fallo": (p.get("error") or {}).get("message", "")}
             print(f"  REINTENTO {clave}: falló ({hecho[clave]['fallo'][:80]}); reprogramado para {nuevo.isoformat()}")
-        except Exception as e:
-            print(f"  ERROR al reintentar {clave}: {e}")
+        except Exception as e:  # p. ej. Buffer solo deja 1 publicación de YouTube por día: queda para subirlo a mano
+            v.update({"reintento": 2, "fallo": (p.get("error") or {}).get("message", ""), "reintento_error": str(e)[:200]})
+            print(f"  ERROR al reintentar {clave}: {e} -> súbelo a mano")
 
 
 def main():
