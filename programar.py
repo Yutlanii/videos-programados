@@ -77,6 +77,8 @@ def reacomodar(cola, hecho, ahora):
         v = hecho[clave]
         if dt.datetime.fromisoformat(v["cuando"]) <= ahora + dt.timedelta(minutes=20):
             continue  # ya publicado o a punto de publicarse: no se toca
+        if v.get("reintento"):
+            continue  # reintento de una publicación que falló: tiene su propia fecha
         it = por_id.get(vid)
         if it and it["cuando_utc"] == v["cuando"] and red in it["redes"]:
             continue
@@ -92,6 +94,39 @@ def reacomodar(cola, hecho, ahora):
     return borrados
 
 
+ESTADO = "query($i: PostId!) { post(input: {id: $i}) { status error { message } } }"
+HORA_REINTENTO_UTC = 19  # 13:00 en México: lejos de la publicación normal de las 19:00
+
+
+def reintentar(cola, hecho, C, ahora):
+    """Si Buffer no pudo publicar algo de los últimos 3 días (p. ej. límite diario de YouTube), lo vuelve
+    a programar para las 13:00 (México) del siguiente día posible. Máximo 2 reintentos por publicación."""
+    por_id = {i["id"]: i for i in cola}
+    for clave in list(hecho):
+        vid, red = clave.split("|")
+        v = hecho[clave]
+        cuando = dt.datetime.fromisoformat(v["cuando"])
+        if not (ahora - dt.timedelta(days=3) < cuando <= ahora) or v.get("reintento", 0) >= 2:
+            continue
+        try:
+            p = gql(ESTADO, {"i": v["post"]})["post"]
+        except Exception as e:
+            print(f"  (no se pudo revisar {clave}: {e})")
+            continue
+        if not p or p["status"] != "error" or vid not in por_id or red not in C:
+            continue
+        nuevo = ahora.replace(hour=HORA_REINTENTO_UTC, minute=0, second=0, microsecond=0)
+        while nuevo <= ahora + dt.timedelta(minutes=30):
+            nuevo += dt.timedelta(days=1)
+        try:
+            pid = programar(por_id[vid], red, C[red], nuevo)
+            hecho[clave] = {"post": pid, "cuando": nuevo.isoformat(), "programado": ahora.isoformat(),
+                            "reintento": v.get("reintento", 0) + 1, "fallo": (p.get("error") or {}).get("message", "")}
+            print(f"  REINTENTO {clave}: falló ({hecho[clave]['fallo'][:80]}); reprogramado para {nuevo.isoformat()}")
+        except Exception as e:
+            print(f"  ERROR al reintentar {clave}: {e}")
+
+
 def main():
     cola = json.loads((AQUI / "cola.json").read_text(encoding="utf-8"))
     hecho_f = AQUI / "hecho.json"
@@ -101,6 +136,7 @@ def main():
     reacomodar(cola, hecho, ahora)
     C = canales()
     print("Canales en Buffer:", {k: v["displayName"] for k, v in C.items()})
+    reintentar(cola, hecho, C, ahora)
     nuevos, errores = 0, 0
     for item in cola:
         cuando = dt.datetime.fromisoformat(item["cuando_utc"])
