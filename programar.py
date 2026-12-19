@@ -5,6 +5,7 @@ la PC puede estar apagada.
 Secreto necesario en el repositorio: BUFFER_TOKEN (clave de https://publish.buffer.com/settings/api).
 """
 import datetime as dt
+import hashlib
 import json
 import os
 import sys
@@ -67,8 +68,12 @@ def programar(item, red, canal, cuando):
 DEL = """mutation($i: DeletePostInput!) { deletePost(input: $i) { __typename ... on DeletePostSuccess { id } } }"""
 
 
+def firma(item):
+    return hashlib.sha1((item.get("titulo", "") + "\n" + item["texto"]).encode("utf-8")).hexdigest()[:12]
+
+
 def reacomodar(cola, hecho, ahora):
-    """Si un video cambió de fecha, salió de la cola o perdió una red, se borra de Buffer lo ya programado
+    """Si un video cambió de fecha o de texto/título, salió de la cola o perdió una red, se borra de Buffer lo ya programado
     (solo si aún no se publica) para que main() lo vuelva a programar en su fecha nueva."""
     por_id = {i["id"]: i for i in cola}
     borrados = 0
@@ -80,7 +85,9 @@ def reacomodar(cola, hecho, ahora):
         if v.get("reintento"):
             continue  # reintento de una publicación que falló: tiene su propia fecha
         it = por_id.get(vid)
-        if it and it["cuando_utc"] == v["cuando"] and red in it["redes"]:
+        if it and "firma" not in v:
+            v["firma"] = firma(it)  # publicaciones viejas: se toma el texto actual como referencia
+        if it and it["cuando_utc"] == v["cuando"] and red in it["redes"] and v["firma"] == firma(it):
             continue
         try:
             r = gql(DEL, {"i": {"id": v["post"]}})["deletePost"]
@@ -152,7 +159,8 @@ def main():
                 continue
             try:
                 pid = programar(item, red, C[red], cuando)
-                hecho[clave] = {"post": pid, "cuando": item["cuando_utc"], "programado": ahora.isoformat()}
+                hecho[clave] = {"post": pid, "cuando": item["cuando_utc"], "programado": ahora.isoformat(),
+                                "firma": firma(item)}
                 nuevos += 1
                 print(f"  programado {item['id']} en {red} para {item['cuando_utc']}")
             except Exception as e:  # sigue con los demás; el siguiente día lo reintenta
