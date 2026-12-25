@@ -1,0 +1,507 @@
+{
+ "FIS-01|facebook": {
+  "post": "6b149ad6b4760ec00e258b99",
+  "cuando": "2026-12-06T01:00:00+00:00",
+  "programado": "2026-12-05T23:14:30.002670+00:00"
+ },
+ "FIS-01|tiktok": {
+  "post": "6b149ad6b4760ec00e258bc9",
+  "cuando": "2026-12-06T01:00:00+00:00",
+  "programado": "2026-12-05T23:14:30.002670+00:00"
+ },
+ "GEO-01|facebook": {
+  "post": "6b149ad7917a597feb69dcb6",
+  "cuando": "2026-12-07T01:00:00+00:00",
+  "programado": "2026-12-05T23:14:30.002670+00:00"
+ },
+ "GEO-01|tiktok": {
+  "post": "6b149ad81c202fc1dc326af2",
+  "cuando": "2026-12-07T01:00:00+00:00",
+  "programado": "2026-12-05T23:14:30.002670+00:00"
+ },
+ "AST-01|facebook": {
+  "post": "6b149ad98f3fff7d729ae88c",
+  "cuando": "2026-12-08T01:00:00+00:00",
+  "programado": "2026-12-05T23:14:30.002670+00:00"
+ },
+ "AST-01|tiktok": {
+  "post": "6b149ad91c202fc1dc326e1b",
+  "cuando": "2026-12-08T01:00:00+00:00",
+  "programado": "2026-12-05T23:14:30.002670+00:00"
+ },
+ "MED-01|facebook": {
+  "post": "6b149adab4760ec00e258cae",
+  "cuando": "2026-12-09T01:00:00+00:00",
+  "programado": "2026-12-05T23:14:30.002670+00:00"
+ },
+ "MED-01|tiktok": {
+  "post": "6b149ada1835e1e9e9f61b3c",
+  "cuando": "2026-12-09T01:00:00+00:00",
+  "programado": "2026-12-05T23:14:30.002670+00:00"
+ },
+ "QUI-01|facebook": {
+  "post": "6b149adb1c202fc1dc326ef7",
+  "cuando": "2026-12-10T01:00:00+00:00",
+  "programado": "2026-12-05T23:14:30.002670+00:00"
+ },
+ "QUI-01|tiktok": {
+  "post": "6b149adbb4760ec00e258d63",
+  "cuando": "2026-12-10T01:00:00+00:00",
+  "programado": "2026-12-05T23:14:30.002670+00:00"
+ },
+ "IA-01|facebook": {
+  "post": "6b149adc6f7991d6c5f059ae",
+  "cuando": "2026-12-11T01:00:00+00:00",
+  "programado": "2026-12-05T23:14:30.002670+00:00"
+ },
+ "IA-01|tiktok": {
+  "post": "6b149adc8f3fff7d729aea2e",
+  "cuando": "2026-12-11T01:00:00+00:00",
+  "programado": "2026-12-05T23:14:30.002670+00:00"
+ },
+ "AST-02|facebook": {
+  "post": "6b149add1835e1e9e9f61c22",
+  "cuando": "2026-12-12T01:00:00+00:00",
+  "programado": "2026-12-05T23:14:30.002670+00:00"
+ },
+ "AST-02|tiktok": {
+  "post": "6b149adeb4760ec00e258e1a",
+  "cuando": "2026-12-12T01:00:00+00:00",
+  "programado": "2026-12-05T23:14:30.002670+00:00"
+ },
+ "FIS-01|youtube": {
+  "post": "6b149b206f7991d6c5f09a6b",
+  "cuando": "2026-12-06T01:00:00+00:00",
+  "programado": "2026-12-05T23:15:44.113172+00:00"
+ },
+ "GEO-01|youtube": {
+  "post": "6b149b211835e1e9e9f6447f",
+  "cuando": "2026-12-07T01:00:00+00:00",
+  "programado": "2026-12-05T23:15:44.113172+00:00"
+ },
+ "AST-01|youtube": {
+  "post": "6b149b21b4760ec00e25aeba",
+  "cuando": "2026-12-08T01:00:00+00:00",
+  "programado": "2026-12-05T23:15:44.113172+00:00"
+ },
+ "MED-01|youtube": {
+  "post": "6b149b211c202fc1dc32938d",
+  "cuando": "2026-12-09T01:00:00+00:00",
+  "programado": "2026-12-05T23:15:44.113172+00:00"
+ },
+ "QUI-01|youtube": {
+  "post": "6b149b226f7991d6c5f09ae0",
+  "cuando": "2026-12-10T01:00:00+00:00",
+  "programado": "2026-12-05T23:15:44.113172+00:00"
+ },
+ "IA-01|youtube": {
+  "post": "6b149b22b4760ec00e25af64",
+  "cuando": "2026-12-11T01:00:00+00:00",
+  "programado": "2026-12-05T23:15:44.113172+00:00"
+ },
+ "AST-02|youtube": {
+  "post": "6b149b231c202fc1dc3293e2",
+  "cuando": "2026-12-12T01:00:00+00:00",
+  "programado": "2026-12-05T23:15:44.113172+00:00"
+ },
+ "AST-03|facebook": {
+  "post": "6b19bb8e0fc1e806a477e5b5",
+  "cuando": "2026-12-13T01:00:00+00:00",
+  "programado": "2026-12-09T20:35:22.155771+00:00"
+ },
+ "AST-03|tiktok": {
+  "post": "6b19bb8eb612582ec320383b",
+  "cuando": "2026-12-13T01:00:00+00:00",
+  "programado": "2026-12-09T20:35:22.155771+00:00"
+ },
+ "AST-03|youtube": {
+  "post": "6b19bb8f533368ab7356604e",
+  "cuando": "2026-12-13T01:00:00+00:00",
+  "programado": "2026-12-09T20:35:22.155771+00:00"
+ },
+ "AST-04|facebook": {
+  "post": "6b1c6060493a6639d494ca50",
+  "cuando": "2026-12-14T01:00:00+00:00",
+  "programado": "2026-12-11T20:43:05.641510+00:00"
+ },
+ "AST-04|tiktok": {
+  "post": "6b1c6061f0acc85bade219ee",
+  "cuando": "2026-12-14T01:00:00+00:00",
+  "programado": "2026-12-11T20:43:05.641510+00:00"
+ },
+ "AST-04|youtube": {
+  "post": "6b1c6061493a6639d494ca51",
+  "cuando": "2026-12-14T01:00:00+00:00",
+  "programado": "2026-12-11T20:43:05.641510+00:00"
+ },
+ "IA-02|facebook": {
+  "post": "6b1c6062a005c256b610a520",
+  "cuando": "2026-12-15T01:00:00+00:00",
+  "programado": "2026-12-11T20:43:05.641510+00:00"
+ },
+ "IA-02|tiktok": {
+  "post": "6b1c60638f298016c66026fc",
+  "cuando": "2026-12-15T01:00:00+00:00",
+  "programado": "2026-12-11T20:43:05.641510+00:00"
+ },
+ "IA-02|youtube": {
+  "post": "6b1c6063a005c256b610a523",
+  "cuando": "2026-12-15T01:00:00+00:00",
+  "programado": "2026-12-11T20:43:05.641510+00:00"
+ },
+ "FIS-14|facebook": {
+  "post": "6b1c60648f298016c66026fe",
+  "cuando": "2026-12-17T01:00:00+00:00",
+  "programado": "2026-12-11T20:43:05.641510+00:00"
+ },
+ "FIS-14|tiktok": {
+  "post": "6b1c60642db604a5089ff1ff",
+  "cuando": "2026-12-17T01:00:00+00:00",
+  "programado": "2026-12-11T20:43:05.641510+00:00"
+ },
+ "FIS-14|youtube": {
+  "post": "6b1c6065493a6639d494ca61",
+  "cuando": "2026-12-17T01:00:00+00:00",
+  "programado": "2026-12-11T20:43:05.641510+00:00"
+ },
+ "AST-26|facebook": {
+  "post": "6b1c9bdce4127730e13294bb",
+  "cuando": "2026-12-16T01:00:00+00:00",
+  "programado": "2026-12-12T00:56:59.198179+00:00"
+ },
+ "AST-26|tiktok": {
+  "post": "6b1c9bdce4127730e13294bd",
+  "cuando": "2026-12-16T01:00:00+00:00",
+  "programado": "2026-12-12T00:56:59.198179+00:00"
+ },
+ "AST-26|youtube": {
+  "post": "6b1c9bddbc9ba00e323b94b3",
+  "cuando": "2026-12-16T01:00:00+00:00",
+  "programado": "2026-12-12T00:56:59.198179+00:00"
+ },
+ "AST-19|facebook": {
+  "post": "6b1c9bdeeb81417f37e09e62",
+  "cuando": "2026-12-18T01:00:00+00:00",
+  "programado": "2026-12-12T00:56:59.198179+00:00"
+ },
+ "AST-19|tiktok": {
+  "post": "6b1c9bdebc9ba00e323b950a",
+  "cuando": "2026-12-18T01:00:00+00:00",
+  "programado": "2026-12-12T00:56:59.198179+00:00"
+ },
+ "AST-19|youtube": {
+  "post": "6b1c9bdfbc9ba00e323b950b",
+  "cuando": "2026-12-18T01:00:00+00:00",
+  "programado": "2026-12-12T00:56:59.198179+00:00"
+ },
+ "FIS-15|facebook": {
+  "post": "6b1c9bdf669944ad5fa7db2f",
+  "cuando": "2026-12-19T01:00:00+00:00",
+  "programado": "2026-12-12T00:56:59.198179+00:00"
+ },
+ "FIS-15|tiktok": {
+  "post": "6b1c9be0f30f22d7069ac49d",
+  "cuando": "2026-12-19T01:00:00+00:00",
+  "programado": "2026-12-12T00:56:59.198179+00:00"
+ },
+ "FIS-15|youtube": {
+  "post": "6b1c9be06424bceeb2ec7e53",
+  "cuando": "2026-12-19T01:00:00+00:00",
+  "programado": "2026-12-12T00:56:59.198179+00:00",
+  "reintento": 2,
+  "fallo": "The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.",
+  "reintento_error": "You have already scheduled the maximum number of posts YouTube allows in a day (1). Please consider scheduling this post for another day."
+ },
+ "QUI-02|facebook": {
+  "post": "6b25d9316bf2cf66f5e65e08",
+  "cuando": "2026-12-27T01:00:00+00:00",
+  "programado": "2026-12-19T01:09:00.712673+00:00",
+  "firma": "f40aa73e29ef",
+  "firma_video": "7599403"
+ },
+ "QUI-02|tiktok": {
+  "post": "6b25d9319707a666005b1350",
+  "cuando": "2026-12-27T01:00:00+00:00",
+  "programado": "2026-12-19T01:09:00.712673+00:00",
+  "firma": "f40aa73e29ef",
+  "firma_video": "7599403"
+ },
+ "FIS-03|facebook": {
+  "post": "6b25dbf92b6ec5ec494f400b",
+  "cuando": "2026-12-20T01:00:00+00:00",
+  "programado": "2026-12-19T01:20:50.356760+00:00",
+  "firma": "bb6df1c83059",
+  "firma_video": "12655196"
+ },
+ "FIS-03|tiktok": {
+  "post": "6b25dbfa0f5247b3d5a3fb0f",
+  "cuando": "2026-12-20T01:00:00+00:00",
+  "programado": "2026-12-19T01:20:50.356760+00:00",
+  "firma": "bb6df1c83059",
+  "firma_video": "12655196"
+ },
+ "FIS-03|youtube": {
+  "post": "6b25dbfa47b676a506406ed8",
+  "cuando": "2026-12-20T01:00:00+00:00",
+  "programado": "2026-12-19T01:20:50.356760+00:00",
+  "firma": "bb6df1c83059",
+  "firma_video": "12655196"
+ },
+ "AST-09|facebook": {
+  "post": "6b25dbfd47b676a506406f54",
+  "cuando": "2026-12-22T01:00:00+00:00",
+  "programado": "2026-12-19T01:20:50.356760+00:00",
+  "firma": "412270c551e0",
+  "firma_video": "10618616"
+ },
+ "AST-09|tiktok": {
+  "post": "6b25dbfd0f5247b3d5a3fb11",
+  "cuando": "2026-12-22T01:00:00+00:00",
+  "programado": "2026-12-19T01:20:50.356760+00:00",
+  "firma": "412270c551e0",
+  "firma_video": "10618616"
+ },
+ "FIS-02|facebook": {
+  "post": "6b25dbff2b6ec5ec494f419b",
+  "cuando": "2026-12-23T01:00:00+00:00",
+  "programado": "2026-12-19T01:20:50.356760+00:00",
+  "firma": "5898b2372b90",
+  "firma_video": "11029948"
+ },
+ "FIS-02|tiktok": {
+  "post": "6b25dbfff769fff1151b4ff3",
+  "cuando": "2026-12-23T01:00:00+00:00",
+  "programado": "2026-12-19T01:20:50.356760+00:00",
+  "firma": "5898b2372b90",
+  "firma_video": "11029948"
+ },
+ "AST-22|facebook": {
+  "post": "6b25dc02f769fff1151b4ffd",
+  "cuando": "2026-12-24T01:00:00+00:00",
+  "programado": "2026-12-19T01:20:50.356760+00:00",
+  "firma": "7f2f3bf63925",
+  "firma_video": "19257845"
+ },
+ "AST-22|tiktok": {
+  "post": "6b25dc022b6ec5ec494f41a0",
+  "cuando": "2026-12-24T01:00:00+00:00",
+  "programado": "2026-12-19T01:20:50.356760+00:00",
+  "firma": "7f2f3bf63925",
+  "firma_video": "19257845"
+ },
+ "AST-07|facebook": {
+  "post": "6b25dc042b6ec5ec494f41a2",
+  "cuando": "2026-12-25T01:00:00+00:00",
+  "programado": "2026-12-19T01:20:50.356760+00:00",
+  "firma": "f9af07ecbcc9",
+  "firma_video": "11461796"
+ },
+ "AST-07|tiktok": {
+  "post": "6b25dc046bf2cf66f5e736bb",
+  "cuando": "2026-12-25T01:00:00+00:00",
+  "programado": "2026-12-19T01:20:50.356760+00:00",
+  "firma": "f9af07ecbcc9",
+  "firma_video": "11461796"
+ },
+ "TEC-01|facebook": {
+  "post": "6b25dc059707a666005bffb6",
+  "cuando": "2026-12-26T01:00:00+00:00",
+  "programado": "2026-12-19T01:20:50.356760+00:00",
+  "firma": "f379931b4943",
+  "firma_video": "16733283"
+ },
+ "TEC-01|tiktok": {
+  "post": "6b25dc060f5247b3d5a3fe5a",
+  "cuando": "2026-12-26T01:00:00+00:00",
+  "programado": "2026-12-19T01:20:50.356760+00:00",
+  "firma": "f379931b4943",
+  "firma_video": "16733283"
+ },
+ "TEC-02|facebook": {
+  "post": "6b2813d2c7a6e541bd51c158",
+  "cuando": "2026-12-28T01:00:00+00:00",
+  "programado": "2026-12-20T17:43:43.571616+00:00",
+  "firma": "7809eec5b641",
+  "firma_video": "10771883"
+ },
+ "TEC-02|tiktok": {
+  "post": "6b2813d3544619e16026f4b7",
+  "cuando": "2026-12-28T01:00:00+00:00",
+  "programado": "2026-12-20T17:43:43.571616+00:00",
+  "firma": "7809eec5b641",
+  "firma_video": "10771883"
+ },
+ "AST-31|facebook": {
+  "post": "6b2823260a2e7b2b428bc4d8",
+  "cuando": "2026-12-21T01:00:00+00:00",
+  "programado": "2026-12-20T18:49:06.393955+00:00",
+  "firma": "ad3542befe7c",
+  "firma_video": "70385774"
+ },
+ "AST-31|tiktok": {
+  "post": "6b282327c7a6e541bd5860ee",
+  "cuando": "2026-12-21T01:00:00+00:00",
+  "programado": "2026-12-20T18:49:06.393955+00:00",
+  "firma": "ad3542befe7c",
+  "firma_video": "70385774"
+ },
+ "AST-31|youtube": {
+  "post": "6b2885d61ade8fa540da10d5",
+  "cuando": "2026-12-21T01:58:00+00:00",
+  "programado": "2026-12-21T01:50:11.726471+00:00",
+  "reintento": 1,
+  "fallo": "The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later."
+ },
+ "AST-09|youtube": {
+  "post": "6b2885d8544619e16051eaf4",
+  "cuando": "2026-12-22T02:03:00+00:00",
+  "base": "2026-12-22T01:00:00+00:00",
+  "programado": "2026-12-21T01:50:11.726471+00:00",
+  "firma": "412270c551e0",
+  "firma_video": "10618616"
+ },
+ "FIS-02|youtube": {
+  "post": "6b2885d90a2e7b2b42b00d31",
+  "cuando": "2026-12-23T02:03:00+00:00",
+  "base": "2026-12-23T01:00:00+00:00",
+  "programado": "2026-12-21T01:50:11.726471+00:00",
+  "firma": "5898b2372b90",
+  "firma_video": "11029948"
+ },
+ "AST-22|youtube": {
+  "post": "6b2885dc544619e16051eccd",
+  "cuando": "2026-12-24T02:03:00+00:00",
+  "base": "2026-12-24T01:00:00+00:00",
+  "programado": "2026-12-21T01:50:11.726471+00:00",
+  "firma": "7f2f3bf63925",
+  "firma_video": "19257845"
+ },
+ "AST-07|youtube": {
+  "post": "6b2885dd69ca630ae2661f61",
+  "cuando": "2026-12-25T02:03:00+00:00",
+  "base": "2026-12-25T01:00:00+00:00",
+  "programado": "2026-12-21T01:50:11.726471+00:00",
+  "firma": "f9af07ecbcc9",
+  "firma_video": "11461796"
+ },
+ "TEC-01|youtube": {
+  "post": "6b2885df69ca630ae2661f90",
+  "cuando": "2026-12-26T02:03:00+00:00",
+  "base": "2026-12-26T01:00:00+00:00",
+  "programado": "2026-12-21T01:50:11.726471+00:00",
+  "firma": "f379931b4943",
+  "firma_video": "16733283"
+ },
+ "QUI-02|youtube": {
+  "post": "6b2885e0e5e3a1422b400b20",
+  "cuando": "2026-12-27T02:03:00+00:00",
+  "base": "2026-12-27T01:00:00+00:00",
+  "programado": "2026-12-21T01:50:11.726471+00:00",
+  "firma": "f40aa73e29ef",
+  "firma_video": "7599403"
+ },
+ "TEC-02|youtube": {
+  "post": "6b2885e069ca630ae2661fd2",
+  "cuando": "2026-12-28T02:03:00+00:00",
+  "base": "2026-12-28T01:00:00+00:00",
+  "programado": "2026-12-21T01:50:11.726471+00:00",
+  "firma": "7809eec5b641",
+  "firma_video": "10771883"
+ },
+ "AST-05|facebook": {
+  "post": "6b2a2d2cb3fbd43a63c4aba2",
+  "cuando": "2026-12-30T01:00:00+00:00",
+  "base": "2026-12-30T01:00:00+00:00",
+  "programado": "2026-12-22T07:56:25.699843+00:00",
+  "firma": "89fa4d5ebe6e",
+  "firma_video": "10051276"
+ },
+ "AST-05|tiktok": {
+  "post": "6b2a2d2d63db521ce1324aad",
+  "cuando": "2026-12-30T01:00:00+00:00",
+  "base": "2026-12-30T01:00:00+00:00",
+  "programado": "2026-12-22T07:56:25.699843+00:00",
+  "firma": "89fa4d5ebe6e",
+  "firma_video": "10051276"
+ },
+ "AST-05|youtube": {
+  "post": "6b2a2d2db3fbd43a63c4aba5",
+  "cuando": "2026-12-30T02:03:00+00:00",
+  "base": "2026-12-30T01:00:00+00:00",
+  "programado": "2026-12-22T07:56:25.699843+00:00",
+  "firma": "89fa4d5ebe6e",
+  "firma_video": "10051276"
+ },
+ "AST-15|facebook": {
+  "post": "6b2b7ceb57461fe6141fd330",
+  "cuando": "2026-12-31T01:00:00+00:00",
+  "base": "2026-12-31T01:00:00+00:00",
+  "programado": "2026-12-23T07:48:56.681837+00:00",
+  "firma": "0afcd7b05601",
+  "firma_video": "11693915"
+ },
+ "AST-15|tiktok": {
+  "post": "6b2b7cec7be6ccc734a2aa38",
+  "cuando": "2026-12-31T01:00:00+00:00",
+  "base": "2026-12-31T01:00:00+00:00",
+  "programado": "2026-12-23T07:48:56.681837+00:00",
+  "firma": "0afcd7b05601",
+  "firma_video": "11693915"
+ },
+ "AST-15|youtube": {
+  "post": "6b2b7cec57461fe6141fd345",
+  "cuando": "2026-12-31T02:03:00+00:00",
+  "base": "2026-12-31T01:00:00+00:00",
+  "programado": "2026-12-23T07:48:56.681837+00:00",
+  "firma": "0afcd7b05601",
+  "firma_video": "11693915"
+ },
+ "QUI-19|facebook": {
+  "post": "6b2ccf00f4651c6202e1e508",
+  "cuando": "2027-01-01T01:00:00+00:00",
+  "base": "2027-01-01T01:00:00+00:00",
+  "programado": "2026-12-24T07:51:26.844297+00:00",
+  "firma": "5b879c978a41",
+  "firma_video": "14345420"
+ },
+ "QUI-19|tiktok": {
+  "post": "6b2ccf01b187c1e57ca7d21e",
+  "cuando": "2027-01-01T01:00:00+00:00",
+  "base": "2027-01-01T01:00:00+00:00",
+  "programado": "2026-12-24T07:51:26.844297+00:00",
+  "firma": "5b879c978a41",
+  "firma_video": "14345420"
+ },
+ "QUI-19|youtube": {
+  "post": "6b2ccf01f4651c6202e1e509",
+  "cuando": "2027-01-01T02:03:00+00:00",
+  "base": "2027-01-01T01:00:00+00:00",
+  "programado": "2026-12-24T07:51:26.844297+00:00",
+  "firma": "5b879c978a41",
+  "firma_video": "14345420"
+ },
+ "AST-20|facebook": {
+  "post": "6b2db72a1444d0e1aa153a2d",
+  "cuando": "2026-12-29T01:00:00+00:00",
+  "base": "2026-12-29T01:00:00+00:00",
+  "programado": "2026-12-25T00:21:17.785209+00:00",
+  "firma": "fcf3a2312f4e",
+  "firma_video": "15505146"
+ },
+ "AST-20|tiktok": {
+  "post": "6b2db72a6a8dfd2bf7901f88",
+  "cuando": "2026-12-29T01:00:00+00:00",
+  "base": "2026-12-29T01:00:00+00:00",
+  "programado": "2026-12-25T00:21:17.785209+00:00",
+  "firma": "fcf3a2312f4e",
+  "firma_video": "15505146"
+ },
+ "AST-20|youtube": {
+  "post": "6b2db72b3b7750b7ea57f273",
+  "cuando": "2026-12-29T02:03:00+00:00",
+  "base": "2026-12-29T01:00:00+00:00",
+  "programado": "2026-12-25T00:21:17.785209+00:00",
+  "firma": "fcf3a2312f4e",
+  "firma_video": "15505146"
+ }
+}

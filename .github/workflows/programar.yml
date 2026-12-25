@@ -1,0 +1,27 @@
+name: Programar publicaciones en Buffer
+on:
+  schedule:
+    - cron: "17 13 * * *"   # todos los días, 07:17 en México (13:17 UTC)
+  workflow_dispatch: {}      # botón "Run workflow" para correrlo a mano
+  push:
+    paths: ["cola.json"]     # y cada vez que se agregan videos nuevos
+permissions:
+  contents: write
+concurrency: programar
+jobs:
+  programar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Programar lo que viene
+        env: { BUFFER_TOKEN: "${{ secrets.BUFFER_TOKEN }}" }
+        run: python programar.py
+      - name: Guardar lo programado
+        if: always()
+        run: |
+          git config user.name "programador"
+          git config user.email "actions@users.noreply.github.com"
+          git add hecho.json
+          git diff --cached --quiet || (git commit -m "Programadas en Buffer" && git push)
