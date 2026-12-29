@@ -120,6 +120,11 @@ def estado_post(pid):
         return {}
 
 
+def en_pausa_yt(ahora):
+    p = json.loads(ESTADO_F.read_text(encoding="utf-8")).get("youtube_pausa_hasta") if ESTADO_F.exists() else None
+    return bool(p) and ahora < dt.datetime.fromisoformat(p.replace("Z", "+00:00"))
+
+
 def planear_youtube(cola, hecho, ahora):
     """Calcula PLAN_YT y limpia de hecho.json los Shorts de YouTube que fallaron (vuelven a la fila)."""
     ultimo = None
@@ -278,7 +283,7 @@ def main():
             clave = f"{item['id']}|{red}"
             if clave in hecho:
                 continue
-            if red == "youtube" and item["id"] not in PLAN_YT:
+            if red == "youtube" and (item["id"] not in PLAN_YT or en_pausa_yt(ahora)):
                 continue
             cuando = hora_red(item, red)
             if not (ahora + dt.timedelta(minutes=20) < cuando <= limite):
