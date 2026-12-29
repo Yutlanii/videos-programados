@@ -1,7 +1,7 @@
 name: Programar publicaciones en Buffer
 on:
   schedule:
-    - cron: "17 13 * * *"   # todos los días, 07:17 en México (13:17 UTC)
+    - cron: "17 */3 * * *"   # cada 3 horas: si Buffer rechaza un Short, vuelve a la fila en pocas horas
   workflow_dispatch:         # botón "Run workflow" para correrlo a mano
     inputs:
       script: { description: "script a correr", default: "programar.py" }

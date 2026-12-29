@@ -91,11 +91,82 @@ def desfase_yt():
     return json.loads(ESTADO_F.read_text(encoding="utf-8")).get("youtube_min", 0) if ESTADO_F.exists() else 0
 
 
+PLAN_YT = {}  # {id: datetime} lo llena planear_youtube()
+
+
 def hora_red(item, red):
-    """YouTube (vía Buffer) solo deja 1 publicación cada 24 h; si una se atrasa unos segundos, la del día siguiente
-    choca. Por eso YouTube puede ir unos minutos después de la hora normal."""
+    """YouTube va según la fila de planear_youtube(); las demás redes, a la hora de la cola."""
     base = dt.datetime.fromisoformat(item["cuando_utc"])
-    return base + dt.timedelta(minutes=desfase_yt()) if red == "youtube" else base
+    if red == "youtube":
+        return PLAN_YT.get(item["id"], base + dt.timedelta(minutes=desfase_yt()))
+    return base
+
+
+# ------------------------------------------------------------------ fila de YouTube
+# Buffer (plan gratis) deja 1 Short de YouTube cada 24 h MÓVILES, contadas al segundo desde que el anterior se envió
+# de verdad. Con una hora fija diaria, basta que Buffer envíe uno unos segundos tarde para que el siguiente se rechace.
+# Por eso YouTube funciona como una fila: cada Short va al menos 24 h + MARGEN después del anterior; si eso lo empuja
+# más de TOLERANCIA después de su hora preferida, pasa al día siguiente (y los demás se recorren un día). Nunca se
+# pierde un video: si Buffer rechaza o falla uno, en la siguiente corrida vuelve a la fila en su lugar.
+MARGEN_YT = dt.timedelta(minutes=2)
+TOLERANCIA_YT = dt.timedelta(minutes=90)
+
+
+def estado_post(pid):
+    try:
+        return gql("query($i: PostId!) { post(input: {id: $i}) { status sentAt dueAt error { message } } }", {"i": pid})["post"] or {}
+    except Exception as e:
+        print(f"  (no se pudo revisar {pid}: {e})")
+        return {}
+
+
+def planear_youtube(cola, hecho, ahora):
+    """Calcula PLAN_YT y limpia de hecho.json los Shorts de YouTube que fallaron (vuelven a la fila)."""
+    ultimo = None
+    for clave, v in list(hecho.items()):
+        if not clave.endswith("|youtube"):
+            continue
+        c = dt.datetime.fromisoformat(v["cuando"])
+        if v.get("enviado"):
+            t = dt.datetime.fromisoformat(v["enviado"])
+            ultimo = max(ultimo or t, t)
+            continue
+        if c > ahora + dt.timedelta(minutes=20) or c < ahora - dt.timedelta(days=4) or v.get("reintento", 0) >= 2:
+            continue  # futuro, muy viejo, o ya marcado para subir a mano
+        p = estado_post(v["post"])
+        if p.get("status") == "sent" and p.get("sentAt"):
+            v["enviado"] = p["sentAt"].replace("Z", "+00:00")
+            t = dt.datetime.fromisoformat(v["enviado"])
+            ultimo = max(ultimo or t, t)
+        elif p.get("status") == "error":
+            msg = (p.get("error") or {}).get("message", "")
+            print(f"  YouTube {clave} falló en Buffer ({msg[:70]}): vuelve a la fila")
+            try:
+                gql(DEL, {"i": {"id": v["post"]}})
+            except Exception:
+                pass
+            hecho.pop(clave)
+    t_min = (ultimo + dt.timedelta(hours=24) + MARGEN_YT) if ultimo else ahora
+    t_min = max(t_min, ahora + dt.timedelta(minutes=25))
+    print(f"  último Short enviado: {ultimo.isoformat() if ultimo else '—'}; el siguiente no antes de {t_min.isoformat()}")
+    pendientes = [i for i in cola if "youtube" in i["redes"]
+                  and not hecho.get(f"{i['id']}|youtube", {}).get("enviado")
+                  and not (f"{i['id']}|youtube" in hecho and dt.datetime.fromisoformat(hecho[f"{i['id']}|youtube"]["cuando"]) <= ahora + dt.timedelta(minutes=20))
+                  and dt.datetime.fromisoformat(i["cuando_utc"]) > ahora - dt.timedelta(days=4)]
+    pendientes.sort(key=lambda i: i["cuando_utc"])
+    for it in pendientes:
+        pref = dt.datetime.fromisoformat(it["cuando_utc"]) + dt.timedelta(minutes=desfase_yt())
+        while max(pref, t_min) > pref + TOLERANCIA_YT:
+            pref += dt.timedelta(days=1)
+        slot = max(pref, t_min).replace(second=0, microsecond=0)
+        if slot < max(pref, t_min):
+            slot += dt.timedelta(minutes=1)
+        PLAN_YT[it["id"]] = slot
+        t_min = slot + dt.timedelta(hours=24) + MARGEN_YT
+    for it in pendientes[:12]:
+        base = dt.datetime.fromisoformat(it["cuando_utc"])
+        atraso = (PLAN_YT[it["id"]] - base).total_seconds() / 3600
+        print(f"  fila YouTube: {it['id']} → {PLAN_YT[it['id']].isoformat()} ({atraso:+.1f} h respecto a su fecha)")
 
 
 DEL = """mutation($i: DeletePostInput!) { deletePost(input: $i) { __typename ... on DeletePostSuccess { id } } }"""
@@ -162,7 +233,7 @@ def reintentar(cola, hecho, C, ahora):
         except Exception as e:
             print(f"  (no se pudo revisar {clave}: {e})")
             continue
-        if not p or p["status"] != "error" or vid not in por_id or red not in C:
+        if not p or p["status"] != "error" or vid not in por_id or red not in C or red == "youtube":
             continue
         msg = (p.get("error") or {}).get("message", "")
         limite_yt = red == "youtube" and "daily posting limit" in msg and ahora - cuando < dt.timedelta(hours=12)
@@ -195,18 +266,20 @@ def main():
     limite = ahora + dt.timedelta(days=DIAS)
     C = canales()
     print("Canales en Buffer:", {k: v["displayName"] for k, v in C.items()})
-    reintentar(cola, hecho, C, ahora)  # antes de reacomodar: puede recorrer la hora de YouTube
+    reintentar(cola, hecho, C, ahora)  # Facebook/TikTok; YouTube lo maneja su fila
+    planear_youtube(cola, hecho, ahora)
     reacomodar(cola, hecho, ahora)
     nuevos, errores = 0, 0
     for item in cola:
-        cuando = dt.datetime.fromisoformat(item["cuando_utc"])
-        if not (ahora + dt.timedelta(minutes=20) < cuando <= limite):
-            continue
         for red in item["redes"]:
             clave = f"{item['id']}|{red}"
             if clave in hecho:
                 continue
+            if red == "youtube" and item["id"] not in PLAN_YT:
+                continue
             cuando = hora_red(item, red)
+            if not (ahora + dt.timedelta(minutes=20) < cuando <= limite):
+                continue
             if red not in C:
                 print(f"  (sin canal de {red} en Buffer: se salta {item['id']})")
                 continue
