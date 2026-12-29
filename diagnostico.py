@@ -1,29 +1,36 @@
-"""Diagnóstico de YouTube en Buffer: lista TODAS las publicaciones del canal (no solo las nuestras)."""
-import datetime as dt, json
+"""Diagnóstico de YouTube en Buffer: límites diarios del canal y todas sus publicaciones cercanas."""
+import json
 from programar import gql, canales
 
 def tipo(n):
-    q = 'query($n: String!) { __type(name: $n) { fields { name args { name type { name kind ofType { name kind ofType { name } } } } } inputFields { name type { name kind ofType { name kind ofType { name } } } } enumValues { name } } }'
+    q = 'query($n: String!) { __type(name: $n) { kind fields { name type { name kind ofType { name kind ofType { name kind ofType { name } } } } } inputFields { name type { name kind ofType { name kind ofType { name } } } } enumValues { name } possibleTypes { name } } }'
     return gql(q, {"n": n})["__type"]
 
-Q = tipo("Query")
-for f in Q["fields"]:
-    if "post" in f["name"].lower():
-        print("Query.", f["name"], [(a["name"], json.dumps(a["type"])) for a in f["args"]])
-for n in ("PostsInput", "PostsFiltersInput", "PostFiltersInput", "PostStatus"):
+for n in ("DailyPostingLimitsInput", "DateTimeFilterInput", "PostsSortInput", "PostSortInput"):
     t = tipo(n)
     if t:
-        print(n, [x["name"] for x in (t.get("inputFields") or [])], [x["name"] for x in (t.get("enumValues") or [])])
+        print(n, json.dumps([(x["name"], x["type"]) for x in (t.get("inputFields") or [])])[:600], [x["name"] for x in (t.get("enumValues") or [])])
+q = 'query { __type(name: "Query") { fields { name type { name kind ofType { name kind ofType { name kind ofType { name } } } } } } }'
+for f in gql(q)["__type"]["fields"]:
+    if f["name"] == "dailyPostingLimits":
+        print("dailyPostingLimits ->", json.dumps(f["type"]))
+        def nombre(t):
+            while t and not t.get("name"):
+                t = t.get("ofType")
+            return t["name"] if t else None
+        rt = tipo(nombre(f["type"]))
+        print("  tipo", rt.get("kind"), [x["name"] for x in rt.get("fields") or []], [x["name"] for x in rt.get("possibleTypes") or []])
+        for f2 in rt.get("fields") or []:
+            st = tipo(nombre(f2["type"])) if nombre(f2["type"]) not in ("String", "Int", "Boolean", "DateTime", "ID") else None
+            if st:
+                print("   ", f2["name"], "->", nombre(f2["type"]), [x["name"] for x in st.get("fields") or []])
 yt = canales()["youtube"]
 org = gql("query { account { organizations { id } } }")["account"]["organizations"][0]["id"]
-for st in (["scheduled"], ["error"], ["sent"]):
-    try:
-        q = """query($o: OrganizationId!, $c: [ChannelId!], $s: [PostStatus!]) { posts(first: 60, input: {organizationId: $o, filter: {channelIds: $c, status: $s}}) {
-              edges { node { id status dueAt sentAt createdAt text error { message } } } } }"""
-        d = gql(q, {"o": org, "c": [yt["id"]], "s": st})
-        for e in d["posts"]["edges"]:
-            n = e["node"]
-            if n["dueAt"] and n["dueAt"] > "2026-12-20":
-                print(st[0], n["dueAt"], n["status"], n["sentAt"], n["createdAt"], (n["text"] or "")[:40].replace("\n", " "), (n["error"] or {}).get("message", "")[:60])
-    except Exception as ex:
-        print("posts query falló:", str(ex)[:300])
+q = """query($o: OrganizationId!, $c: [ChannelId!]) { posts(first: 80, input: {organizationId: $o, filter: {channelIds: $c, dueAt: {start: "2026-12-26T00:00:00Z", end: "2027-01-12T00:00:00Z"}}}) {
+      edges { node { id status dueAt sentAt createdAt text error { message } } } } }"""
+try:
+    for e in gql(q, {"o": org, "c": [yt["id"]]})["posts"]["edges"]:
+        n = e["node"]
+        print("POST", n["dueAt"], n["status"], n["sentAt"], n["createdAt"], n["id"], (n["text"] or "")[:35].replace("\n", " "), (n["error"] or {}).get("message", "")[:50])
+except Exception as ex:
+    print("posts falló:", str(ex)[:400])
