@@ -2,7 +2,9 @@ name: Programar publicaciones en Buffer
 on:
   schedule:
     - cron: "17 13 * * *"   # todos los días, 07:17 en México (13:17 UTC)
-  workflow_dispatch: {}      # botón "Run workflow" para correrlo a mano
+  workflow_dispatch:         # botón "Run workflow" para correrlo a mano
+    inputs:
+      script: { description: "script a correr", default: "programar.py" }
   push:
     paths: ["cola.json"]     # y cada vez que se agregan videos nuevos
 permissions:
@@ -17,7 +19,7 @@ jobs:
         with: { python-version: "3.12" }
       - name: Programar lo que viene
         env: { BUFFER_TOKEN: "${{ secrets.BUFFER_TOKEN }}" }
-        run: python programar.py
+        run: python ${{ github.event.inputs.script || 'programar.py' }}
       - name: Guardar lo programado
         if: always()
         run: |
