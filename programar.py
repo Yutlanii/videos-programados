@@ -148,6 +148,9 @@ def planear_youtube(cola, hecho, ahora):
             hecho.pop(clave)
     t_min = (ultimo + dt.timedelta(hours=24) + MARGEN_YT) if ultimo else ahora
     t_min = max(t_min, ahora + dt.timedelta(minutes=25))
+    pausa = json.loads(ESTADO_F.read_text(encoding="utf-8")).get("youtube_pausa_hasta") if ESTADO_F.exists() else None
+    if pausa:  # Buffer anunció una pausa de YouTube (status.buffer.com): nada antes de esa hora
+        t_min = max(t_min, dt.datetime.fromisoformat(pausa.replace("Z", "+00:00")))
     print(f"  último Short enviado: {ultimo.isoformat() if ultimo else '—'}; el siguiente no antes de {t_min.isoformat()}")
     pendientes = [i for i in cola if "youtube" in i["redes"]
                   and not hecho.get(f"{i['id']}|youtube", {}).get("enviado")
