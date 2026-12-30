@@ -69,7 +69,8 @@ def esperar_publicado(url, item, maximo=480):
 def programar(item, red, canal, cuando):
     url = f"{CFG['url_base'].rstrip('/')}/{item['video']}"
     esperar_publicado(url, item)
-    i = {"channelId": canal["id"], "text": item["texto"], "schedulingType": "automatic", "mode": "customScheduled",
+    aviso = red == "youtube" and modo_yt() == "aviso"  # Notify Me: Buffer te manda el video al celular y lo subes tú
+    i = {"channelId": canal["id"], "text": item["texto"], "schedulingType": "notification" if aviso else "automatic", "mode": "customScheduled",
          "dueAt": cuando.strftime("%Y-%m-%dT%H:%M:%S.000Z"),
          "assets": [{"video": {"url": url, "metadata": {"thumbnailOffset": int(CFG.get("miniatura_ms", 1500))}}}]}
     if red == "youtube":
@@ -85,6 +86,11 @@ def programar(item, red, canal, cuando):
 
 
 ESTADO_F = AQUI / "estado.json"  # {"youtube_min": N}: minutos que se recorre YouTube tras chocar con su límite diario
+
+
+def modo_yt():
+    """auto = Buffer publica solo (plan de pago) · aviso = Notify Me (te avisa al celular) · pausa = no se programa YouTube."""
+    return json.loads(ESTADO_F.read_text(encoding="utf-8")).get("youtube_modo", "auto") if ESTADO_F.exists() else "auto"
 
 
 def desfase_yt():
@@ -162,6 +168,14 @@ def planear_youtube(cola, hecho, ahora):
                   and not (f"{i['id']}|youtube" in hecho and dt.datetime.fromisoformat(hecho[f"{i['id']}|youtube"]["cuando"]) <= ahora + dt.timedelta(minutes=20))
                   and dt.datetime.fromisoformat(i["cuando_utc"]) > ahora - dt.timedelta(days=4)]
     pendientes.sort(key=lambda i: i["cuando_utc"])
+    if modo_yt() == "aviso":  # Notify Me no tiene el límite de 24 h: cada uno a su hora; los atrasados, uno cada 30 min desde ya
+        siguiente = ahora + dt.timedelta(minutes=30)
+        for it in pendientes:
+            pref = dt.datetime.fromisoformat(it["cuando_utc"]) + dt.timedelta(minutes=desfase_yt())
+            if pref < siguiente:
+                pref, siguiente = siguiente.replace(second=0, microsecond=0), siguiente + dt.timedelta(minutes=30)
+            PLAN_YT[it["id"]] = pref
+        return
     for it in pendientes:
         pref = dt.datetime.fromisoformat(it["cuando_utc"]) + dt.timedelta(minutes=desfase_yt())
         while max(pref, t_min) > pref + TOLERANCIA_YT:
@@ -277,13 +291,13 @@ def main():
     reintentar(cola, hecho, C, ahora)  # Facebook/TikTok; YouTube lo maneja su fila
     planear_youtube(cola, hecho, ahora)
     reacomodar(cola, hecho, ahora)
-    nuevos, errores = 0, 0
+    nuevos, errores, yt_apagado = 0, 0, False
     for item in cola:
         for red in item["redes"]:
             clave = f"{item['id']}|{red}"
             if clave in hecho:
                 continue
-            if red == "youtube" and (item["id"] not in PLAN_YT or en_pausa_yt(ahora)):
+            if red == "youtube" and (item["id"] not in PLAN_YT or en_pausa_yt(ahora) or modo_yt() == "pausa"):
                 continue
             cuando = hora_red(item, red)
             if not (ahora + dt.timedelta(minutes=20) < cuando <= limite):
@@ -298,9 +312,15 @@ def main():
                 nuevos += 1
                 print(f"  programado {item['id']} en {red} para {cuando.isoformat()}")
             except Exception as e:  # sigue con los demás; el siguiente día lo reintenta
+                if red == "youtube" and "not available on the Free plan" in str(e):
+                    yt_apagado = True  # Buffer apagó YouTube automático en el plan gratis: no es una falla de este programa
+                    continue
                 errores += 1
                 print(f"  ERROR {item['id']} en {red}: {e}")
     hecho_f.write_text(json.dumps(hecho, ensure_ascii=False, indent=1), encoding="utf-8")
+    if yt_apagado:
+        print("  AVISO: Buffer no permite YouTube automático en el plan gratis. Opciones en estado.json → youtube_modo: "
+              "'aviso' (Notify Me al celular), 'pausa' (no programar YouTube) o 'auto' con plan de pago.")
     print(f"Listo: {nuevos} nuevas, {errores} errores")
     if errores and not nuevos:
         sys.exit(1)
