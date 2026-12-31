@@ -1,29 +1,5 @@
 [
  {
-  "id": "QUI-02",
-  "titulo": "¿Cómo sabemos que un hueso tiene 10 000 años?",
-  "texto": "¿Cómo sabemos que un hueso tiene 10 000 años?\nUn hueso tiene un reloj escondido en sus átomos. ⏳\n• Todo ser vivo tiene la misma proporción de carbono-14 que el aire.\n• Al morir deja de absorberlo, y cada 5 730 años queda la mitad.\n• Para los dinosaurios se usan otros relojes, como el del uranio.\nEl C-14 sirve hasta unos 50 000 años. ¿Qué fósil te gustaría fechar?\n\n#carbono14 #ciencia #quimica #fosiles #arqueologia",
-  "redes": [
-   "facebook",
-   "tiktok",
-   "youtube"
-  ],
-  "cuando_utc": "2026-12-27T01:00:00+00:00",
-  "video": "v/QUI-02.mp4"
- },
- {
-  "id": "TEC-02",
-  "titulo": "¿Cómo viaja tu mensaje por internet?",
-  "texto": "¿Cómo viaja tu mensaje por internet?\nTu mensaje cruza el océano en menos de un segundo… por un cable en el fondo del mar. 🌊\n• Se parte en paquetes con origen, destino y número de orden.\n• Los routers mandan cada paquete por la mejor ruta del momento.\n• El DNS traduce nombres como \"ejemplo.com\" a números.\nMás del 95 % del tráfico entre continentes va por fibra óptica submarina. ¿Lo sabías?\n\n#internet #ciencia #tecnologia #fibraoptica #comofunciona",
-  "redes": [
-   "facebook",
-   "tiktok",
-   "youtube"
-  ],
-  "cuando_utc": "2026-12-28T01:00:00+00:00",
-  "video": "v/TEC-02.mp4"
- },
- {
   "id": "AST-20",
   "titulo": "¿El Big Bang fue una explosión? No, y esto es lo que pasó",
   "texto": "¿El Big Bang fue una explosión? No, y esto es lo que pasó\nNo: una explosión necesita un «afuera», y no lo había. 💥\n• El Big Bang es el espacio mismo estirándose, en todas partes a la vez.\n• Como un pan con pasas en el horno: ninguna pasa es el centro, y las más lejanas se alejan más rápido.\n• Eso vemos en las galaxias: lo descubrieron Lemaître (1927) y Hubble (1929).\n¿Qué otro mito del universo quieres que desmienta?\n\nImágenes: NASA, ESA, H. Teplitz y M. Rafelski (Hubble); NASA, ESA, CSA, STScI (Webb); ESA/Hubble; Lemaître: Caltech, 1933 (dominio público); Hubble: J. Hagemeyer (dominio público).\n\n#astronomia #espacio #universo #bigbang #ciencia",
@@ -92,7 +68,7 @@
    "tiktok",
    "youtube"
   ],
-  "cuando_utc": "2027-01-03T01:00:00+00:00",
+  "cuando_utc": "2027-01-04T01:00:00+00:00",
   "video": "v/AST-30.mp4"
  },
  {
@@ -104,7 +80,7 @@
    "tiktok",
    "youtube"
   ],
-  "cuando_utc": "2027-01-04T01:00:00+00:00",
+  "cuando_utc": "2027-01-05T01:00:00+00:00",
   "video": "v/AST-17.mp4"
  },
  {
@@ -116,7 +92,7 @@
    "tiktok",
    "youtube"
   ],
-  "cuando_utc": "2027-01-05T01:00:00+00:00",
+  "cuando_utc": "2027-01-07T01:00:00+00:00",
   "video": "v/AST-18.mp4"
  },
  {
@@ -128,7 +104,7 @@
    "tiktok",
    "youtube"
   ],
-  "cuando_utc": "2027-01-06T01:00:00+00:00",
+  "cuando_utc": "2027-01-08T01:00:00+00:00",
   "video": "v/AST-13.mp4"
  },
  {
@@ -140,7 +116,7 @@
    "tiktok",
    "youtube"
   ],
-  "cuando_utc": "2027-01-07T01:00:00+00:00",
+  "cuando_utc": "2027-01-09T01:00:00+00:00",
   "video": "v/AST-16.mp4"
  },
  {
@@ -152,7 +128,7 @@
    "tiktok",
    "youtube"
   ],
-  "cuando_utc": "2027-01-08T01:00:00+00:00",
+  "cuando_utc": "2027-01-10T01:00:00+00:00",
   "video": "v/AST-08.mp4"
  },
  {
@@ -164,7 +140,7 @@
    "tiktok",
    "youtube"
   ],
-  "cuando_utc": "2027-01-09T01:00:00+00:00",
+  "cuando_utc": "2027-01-11T01:00:00+00:00",
   "video": "v/AST-11.mp4"
  },
  {
@@ -176,7 +152,7 @@
    "tiktok",
    "youtube"
   ],
-  "cuando_utc": "2027-01-10T01:00:00+00:00",
+  "cuando_utc": "2027-01-12T01:00:00+00:00",
   "video": "v/AST-25.mp4"
  },
  {
@@ -188,7 +164,7 @@
    "tiktok",
    "youtube"
   ],
-  "cuando_utc": "2027-01-11T01:00:00+00:00",
+  "cuando_utc": "2027-01-13T01:00:00+00:00",
   "video": "v/AST-29.mp4"
  },
  {
@@ -200,7 +176,31 @@
    "tiktok",
    "youtube"
   ],
-  "cuando_utc": "2027-01-12T01:00:00+00:00",
+  "cuando_utc": "2027-01-14T01:00:00+00:00",
   "video": "v/AST-14.mp4"
+ },
+ {
+  "id": "AST-32",
+  "titulo": "¿Por qué la Luna se ve gigante en el horizonte? 🌕",
+  "texto": "¿Por qué la Luna se ve gigante en el horizonte? 🌕\nNo crece: con el mismo zoom, al salir y ya arriba mide igual (y en el horizonte está un poco más lejos).\n• La comparas con casas y árboles, y tu cerebro la siente lejísimos.\n• Si algo «lejano» se ve del mismo tamaño, el cerebro concluye que es enorme.\n• Pruébalo: con el brazo estirado, la uña del meñique la tapa igual al salir y arriba.\n¿Ya la habías notado? ¿Qué otra cosa del cielo quieres que explique?\n\nImágenes: Bill Ingalls / NASA (superlunas en Washington); Gregory H. Revera (Luna, CC BY-SA 3.0).\n\n#astronomia #espacio #universo #luna #ciencia",
+  "redes": [
+   "facebook",
+   "tiktok",
+   "youtube"
+  ],
+  "cuando_utc": "2027-01-03T01:00:00+00:00",
+  "video": "v/AST-32.mp4"
+ },
+ {
+  "id": "AST-33",
+  "titulo": "¿Las estrellas que ves ya están muertas? ⭐",
+  "texto": "¿Las estrellas que ves ya están muertas? ⭐\nCasi nunca. Su luz sí es vieja: la de Sirio tardó 8 años en llegar y la de la Estrella Polar, unos 400.\n• Pero una estrella vive millones o miles de millones de años.\n• Para el Sol, 500 años son como 2 minutos en la vida de una persona.\n• ¿Alguna muerta? Rarísimo: Betelgeuse explotará algún día… quizá en unos 100 000 años.\n¿Qué estrella buscas tú en el cielo?\n\nImágenes: Uroš Novina (Sirio, CC BY 2.0); Kevin Hadley (estelas alrededor de la Polar, CC BY-SA 3.0); Rogelio Bernal Andreo (Orión, CC BY-SA 3.0); ALMA (ESO/NAOJ/NRAO)/E. O'Gorman/P. Kervella (Betelgeuse, CC BY 4.0); NASA/SDO (Sol).\n\n#astronomia #espacio #universo #estrellas #ciencia",
+  "redes": [
+   "facebook",
+   "tiktok",
+   "youtube"
+  ],
+  "cuando_utc": "2027-01-06T01:00:00+00:00",
+  "video": "v/AST-33.mp4"
  }
 ]
